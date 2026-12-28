@@ -20,21 +20,13 @@ COMPANIES_HOUSE = 'https://find-and-update.company-information.service.gov.uk/co
 SPEAKING = 'https://speaking.brendanellis.com/'
 
 SERVICES = {  # file: service type
- 'time-process-audit.html': 'Business process audit',
- 'automation-ai.html': 'Business process automation',
- 'joined-up-systems.html': 'Systems integration',
- 'change-management.html': 'Change management consulting',
- 'strategy-leadership.html': 'Fractional technology and operations leadership',
- 'ai-adoption.html': 'AI adoption consulting',
+ 'ai-adoption.html': 'AI activation, executive training and adoption',
 }
 SECTION = {  # breadcrumb parent for pages below the top level
- **{f: ('What we do', '/services.html') for f in SERVICES},
  **{f: ('Articles', '/insights.html') for f in ['five-manual-jobs.html', 'tuesday-strategy.html', 'busy-is-a-symptom.html', 'chatgpt-padded-quote.html', 'who-sees-the-ai-bill.html']},
- 'case-studies.html': ('Experience', '/experience.html'),
- 'partners.html': ('About', '/about.html'),
- **{f: ('Tools', '/tools.html') for f in ['aicost.html', 'process-pain-check.html', 'clarity-engine.html', 'costofinaction.html', 'magneticleadership.html', 'usecasegameplan.html']},
+ **{f: ('Tools', '/tools.html') for f in ['aicost.html', 'costofinaction.html']},
 }
-COLLECTION = {'services.html', 'insights.html', 'tools.html', 'case-studies.html', 'experience.html'}
+COLLECTION = {'insights.html', 'tools.html'}
 
 text = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 
@@ -141,9 +133,8 @@ lines = ['# Corbelle', '',
  '- Company: Corbelle Limited, registered in England and Wales, company number 08106968.',
  '- Specialist partners (cyber security, branding, software builds) are brought in under one plan. '
  'Where a partner or vendor pays Corbelle a revenue share, Corbelle says so up front.', '',
- '## Services', link('services.html', '/services.html')] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
- '', '## About', link('about.html', '/about.html'), link('proof.html', '/proof.html'), link('contact.html', '/contact.html'), link('experience.html', '/experience.html'),
- link('case-studies.html', '/case-studies.html'), link('partners.html', '/partners.html'),
+ '## Services', '- Technology decisions, problem first, and thinking like a CFO: ' + SITE + '/'] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
+ '', '## About', link('about.html', '/about.html'), link('proof.html', '/proof.html'), link('contact.html', '/contact.html'),
  '', '## Articles'] + [link(f, REDESIGN[f][0]) for f in ARTICLES] + [
  '', '## Tools', link('tools.html', '/tools.html')] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] == 'Tools'] + [
  '', '## Optional'] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] != 'Tools'] + [

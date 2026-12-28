@@ -6,7 +6,7 @@ about = open('_build/_page_shell.html').read()  # old header and footer, kept fo
 HEAD = about[:about.index('<nav>')]
 FOOT = about[about.index('<footer>'):]
 BOOK = 'https://cal.com/brennie/30min'
-IMG = re.search(r'src="([^"]*)bren-headshot\.jpg"', open('strategy-leadership.html').read()).group(1)
+IMG = 'assets/'
 
 PHOTOS = {
  'five-manual-jobs': ('Bills, a calculator and paperwork spread across a desk', 'Giorgio Tomassetti', 'https://unsplash.com/photos/bills-calculator-and-a-laptop-financial-tasks-underway-LtU_A0NHHtU'),
@@ -21,7 +21,7 @@ dict(slug='five-manual-jobs', tag='Process', month='Nov 2026', num='01',
  title='The 5 manual jobs every growing business is still doing',
  dek='And the cheapest way to stop each one.',
  desc='Five manual jobs quietly eating hours in growing UK businesses, and the cheapest way to stop each one, usually with tools you already own.',
- related=[('time-process-audit.html', 'Time &amp; Process Audit'), ('automation-ai.html', 'Automation &amp; AI Quick Wins')],
+ related=[],
  body='''
 <p>Every business I walk into thinks it's unusual.</p>
 <p>It isn't.</p>
@@ -65,7 +65,7 @@ dict(slug='tuesday-strategy', tag='AI', month='Nov 2026', num='02',
  title="You don't need an AI strategy. You need a Tuesday strategy.",
  dek='Why the boring wins pay for the shiny ones.',
  desc="Most owner-led businesses don't need an AI strategy deck. They need to know what AI should do on a normal Tuesday. Here's how to find it.",
- related=[('ai-adoption.html', 'AI Adoption'), ('automation-ai.html', 'Automation &amp; AI Quick Wins')],
+ related=[],
  body='''
 <p>"We need an AI strategy."</p>
 <p>I hear it every week. From boards. From investors. From owners who've just come back from a conference.</p>
@@ -108,7 +108,7 @@ dict(slug='busy-is-a-symptom', tag='People', month='Nov 2026', num='03',
  title="Busy isn't a badge. It's a symptom.",
  dek="What your team's overtime is really telling you.",
  desc="When everyone is busy, it's tempting to hire. But busy is usually a symptom of broken processes, not a shortage of people.",
- related=[('change-management.html', 'Change Management'), ('time-process-audit.html', 'Time &amp; Process Audit')],
+ related=[],
  body='''
 <p>"How's the team?"</p>
 <p>"Busy."</p>
@@ -143,7 +143,7 @@ dict(slug='chatgpt-padded-quote', tag='Buying', month='Nov 2026', num='04',
  title='Before you approve a ChatGPT-padded tech quote',
  dek='What to check when an AI-written proposal suddenly costs a quarter more.',
  desc='Suppliers and buyers are using AI to write and review tech proposals, and scope is creeping up. Five checks before you sign.',
- related=[('strategy-leadership.html', 'Strategy &amp; Fractional Leadership'), ('joined-up-systems.html', 'Joined-Up Systems')],
+ related=[],
  body='''
 <p>A business owner told me recently about a technology proposal they'd been sent.</p>
 <p>Before signing, they ran it through ChatGPT to check it.</p>
@@ -177,7 +177,7 @@ dict(slug='who-sees-the-ai-bill', tag='Guide', month='Nov 2026', num='05',
  title='Who sees the AI bill?',
  dek='Usage costs, who owns them, and when AI in a core process gets expensive.',
  desc='AI tools are cheap to try and easy to forget. Once they sit inside core processes, usage costs grow quietly. Who owns the bill in your business?',
- related=[('ai-adoption.html', 'AI Adoption'), ('/aicost', 'AI Cost Validator')],
+ related=[],
  body='''
 <p>I asked a senior executive a simple question recently.</p>
 <p>"When AI is built into your critical processes and the usage costs go up, who sees the bill?"</p>

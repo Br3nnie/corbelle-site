@@ -8,26 +8,28 @@
 <meta name="description" content="Why performance and fitness brands are about to repeat financial services&#x27; most expensive technology mistakes, and how to avoid them." />
 <link rel="canonical" href="https://www.corbelle.ai/performance-ceiling" />
 <!-- seo:end -->
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,700..900;100,400..700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=7">
+<script src="/site.js?v=3" defer></script>
 <style>
   :root {
-    --teal: #0E5A64;
-    --teal-light: #e6f2f4;
-    --teal-mid: #c5dee1;
-    --navy: #163A5F;
-    --exec-blue: #1F4E79;
-    --charcoal: #1C1F24;
-    --sand: #D9CDBF;
-    --sand-light: #f5f2ee;
-    --warm-white: #FFF7F7;
+    --teal: #0B3A43;
+    --teal-light: #DCE6E7;
+    --teal-mid: #DCE6E7;
+    --navy: #0B3A43;
+    --exec-blue: #0B3A43;
+    --charcoal: #10262C;
+    --sand: #C9D5D7;
+    --sand-light: #EFF3F3;
+    --warm-white: #fff;
     --white: #ffffff;
-    --text-secondary: #4a4e54;
+    --text-secondary: #50656B;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
-    font-family: 'Inter', sans-serif;
-    font-size: 16px;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s);
     line-height: 1.75;
     color: var(--charcoal);
     background: var(--warm-white);
@@ -36,92 +38,38 @@
 
   /* ── SITE NAV ── */
   .wrap { max-width: 1100px; margin: 0 auto; padding: 0 48px; }
-  .s-nav {
-    background: rgba(28,31,36,0.97);
-    border-bottom: 1px solid rgba(255,247,247,0.12);
-    height: 60px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-  }
-  .s-nav .wrap {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .s-logo {
-    font-family: 'Sora', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.24em;
-    text-transform: uppercase;
-    color: #F2F2F2;
-    text-decoration: none;
-  }
-  .s-logo::after {
-    content: "";
-    display: inline-block;
-    width: 6px;
-    height: 6px;
-    margin-left: 10px;
-    border-radius: 50%;
-    background: var(--teal);
-    vertical-align: 1px;
-  }
-  .s-nav-links {
-    display: flex;
-    gap: 28px;
-    align-items: center;
-    list-style: none;
-  }
-  .s-nav-links a {
-    color: rgba(242,242,242,0.72);
-    font-family: 'Sora', sans-serif;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-decoration: none;
-    transition: color 0.15s;
-    white-space: nowrap;
-  }
-  .s-nav-links a:hover,
-  .s-nav-links a.current {
-    color: #F2F2F2;
-  }
-  .s-nav-cta {
-    color: #F2F2F2 !important;
-    background: var(--teal);
-    border-radius: 4px;
-    padding: 8px 14px;
-  }
-  .s-nav-cta:hover {
-    background: #0f6872;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   .float-fab {
     position: fixed;
     right: 1.5rem;
     z-index: 120;
     border: 1px solid rgba(217,205,191,0.45);
-    border-radius: 999px;
+    border-radius:0;
     background: var(--charcoal);
     color: #F2F2F2;
     box-shadow: 0 12px 28px rgba(0,0,0,0.22);
     cursor: pointer;
     appearance: none;
-    font-family: 'Sora', sans-serif;
-    font-size: 0.68rem;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs);
     font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    
+    
     padding: 0.75rem 1rem;
     transition: transform 0.15s, background 0.15s, border-color 0.15s;
   }
   .float-fab:hover {
     transform: translateY(-1px);
-    background: #263039;
+    background: #0B3A43;
     border-color: var(--teal-mid);
   }
   .print-fab {
@@ -133,29 +81,14 @@
 
   @media (max-width: 640px) {
     .wrap { padding: 0 24px; }
-    .s-nav { height: auto; }
-    .s-nav .wrap {
-      min-height: 60px;
-      align-items: flex-start;
-      flex-direction: column;
-      justify-content: center;
-      gap: 12px;
-      padding-top: 14px;
-      padding-bottom: 14px;
-    }
-    .s-nav-links {
-      width: 100%;
-      gap: 16px;
-      overflow-x: auto;
-      padding-bottom: 2px;
-    }
-    .s-nav-links a {
-      font-size: 11px;
-    }
+    
+    
+    
+    
 
     .float-fab {
       right: 1rem;
-      font-size: 0.62rem;
+      font-size:var(--xs);
       padding: 0.65rem 0.85rem;
     }
 
@@ -188,22 +121,22 @@
     padding: 0 2.5rem;
   }
   .cover-series {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.7rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.15em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 2rem;
   }
   .cover-title {
-    font-family: 'Sora', sans-serif;
-    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-family:Archivo,sans-serif;
+    font-size:var(--xl);
     font-weight: 700; line-height: 1.08;
     color: #F2F2F2;
     margin-bottom: 1.5rem;
   }
   .cover-title span { color: var(--teal); }
   .cover-subtitle {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.15rem; font-weight: 400;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s); font-weight: 400;
     color: var(--sand);
     max-width: 600px;
     line-height: 1.6;
@@ -215,29 +148,29 @@
     border-top: 1px solid rgba(217,205,191,0.25);
   }
   .byline-avatar {
-    width: 44px; height: 44px; border-radius: 50%;
+    width: 44px; height: 44px; border-radius:0;
     background: var(--teal);
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Sora', sans-serif;
-    font-size: 0.9rem; font-weight: 700; color: white;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 700; color: white;
     flex-shrink: 0;
   }
-  .byline-name { font-family: 'Sora', sans-serif; font-size: 0.95rem; font-weight: 600; color: #F2F2F2; }
-  .byline-role { font-size: 0.8rem; color: var(--sand); margin-top: 2px; }
+  .byline-name { font-family:Archivo,sans-serif; font-size:var(--s); font-weight: 600; color: #F2F2F2; }
+  .byline-role { font-size:var(--xs); color: var(--sand); margin-top: 2px; }
   .cover-thesis {
     margin-top: 3rem;
     padding: 1.5rem 1.75rem;
     background: rgba(14,90,100,0.15);
     border-left: 3px solid var(--teal);
-    border-radius: 0 4px 4px 0;
+    border-radius:0;
   }
   .cover-thesis-label {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.65rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.12em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 0.5rem;
   }
-  .cover-thesis p { font-size: 0.95rem; color: #e0e0e0; line-height: 1.7; }
+  .cover-thesis p { font-size:var(--s); color: #e0e0e0; line-height: 1.7; }
 
   /* ── TOC ── */
   .toc-section {
@@ -249,9 +182,9 @@
     max-width: 800px; margin: 0 auto; padding: 0 2.5rem;
   }
   .toc-title {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.7rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.15em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 1.5rem;
   }
   .toc-list { list-style: none; column-count: 2; column-gap: 3rem; }
@@ -263,12 +196,12 @@
   }
   .toc-list a {
     text-decoration: none;
-    font-size: 0.88rem; color: var(--charcoal);
+    font-size:var(--xs); color: var(--charcoal);
     display: flex; gap: 0.75rem; align-items: baseline;
     transition: color 0.15s;
   }
   .toc-list a:hover { color: var(--teal); }
-  .toc-num { color: var(--teal); font-weight: 600; font-size: 0.8rem; min-width: 1.5rem; }
+  .toc-num { color: var(--teal); font-weight: 600; font-size:var(--xs); min-width: 1.5rem; }
 
   /* ── LAYOUT ── */
   .page {
@@ -287,12 +220,12 @@
   .back-to-top {
     display: inline-block;
     margin-top: 2.5rem;
-    font-family: 'Sora', sans-serif;
-    font-size: 0.68rem;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs);
     font-weight: 600;
     color: var(--teal);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    
+    
     text-decoration: none;
     border-bottom: 1px solid rgba(14,90,100,0.35);
     transition: color 0.15s, border-color 0.15s;
@@ -323,14 +256,14 @@
   }
 
   .section-eyebrow {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.65rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.15em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 0.75rem;
   }
   .section-title {
-    font-family: 'Sora', sans-serif;
-    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-family:Archivo,sans-serif;
+    font-size:var(--l);
     font-weight: 700; line-height: 1.2;
     color: var(--charcoal);
     margin-bottom: 2rem;
@@ -338,24 +271,24 @@
     border-bottom: 2px solid var(--teal);
   }
   .subsection-title {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.15rem; font-weight: 600;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s); font-weight: 600;
     color: var(--exec-blue);
     margin: 2.5rem 0 1rem;
   }
   .sub2-title {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.95rem; font-weight: 600;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s); font-weight: 600;
     color: var(--navy);
     margin: 2rem 0 0.75rem;
   }
-  p { margin-bottom: 1.25rem; font-size: 0.97rem; color: var(--charcoal); }
+  p { margin-bottom: 1.25rem; font-size:var(--s); color: var(--charcoal); }
   p:last-child { margin-bottom: 0; }
 
   /* ── PULL QUOTE ── */
   .pull-quote {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.1rem; font-weight: 600; font-style: italic;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s); font-weight: 600; font-style: italic;
     color: var(--teal);
     padding: 1.25rem 1.5rem;
     border-left: 3px solid var(--teal);
@@ -367,45 +300,45 @@
   .callout {
     background: var(--teal-light);
     border-top: 3px solid var(--teal);
-    border-radius: 0 0 4px 4px;
+    border-radius:0;
     padding: 1.25rem 1.5rem;
     margin: 2rem 0;
   }
   .callout-label {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.65rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.12em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 0.5rem;
   }
-  .callout p { font-size: 0.95rem; color: var(--charcoal); margin-bottom: 0; }
+  .callout p { font-size:var(--s); color: var(--charcoal); margin-bottom: 0; }
 
   /* ── CASE STUDY ── */
   .case-study {
     background: white;
-    border: 1px solid #e0dbd4;
+    border: 1px solid #C9D5D7;
     border-top: 3px solid var(--teal);
-    border-radius: 0 0 6px 6px;
+    border-radius:0;
     padding: 1.5rem 1.75rem;
     margin: 1.75rem 0 2rem;
   }
   .case-study-label {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.65rem;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs);
     font-weight: 600;
     color: var(--teal);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    
+    
     margin-bottom: 0.75rem;
   }
   .case-study-title {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.05rem;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s);
     font-weight: 600;
     color: var(--navy);
     margin-bottom: 0.9rem;
   }
   .case-study p {
-    font-size: 0.93rem;
+    font-size:var(--xs);
     color: var(--charcoal);
     line-height: 1.7;
     margin-bottom: 0.9rem;
@@ -421,14 +354,14 @@
   }
   .case-study-step strong {
     display: block;
-    font-family: 'Sora', sans-serif;
-    font-size: 0.78rem;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs);
     color: var(--teal);
     margin-bottom: 0.15rem;
   }
   .case-study-step span {
     display: block;
-    font-size: 0.88rem;
+    font-size:var(--xs);
     color: var(--text-secondary);
     line-height: 1.55;
   }
@@ -449,13 +382,13 @@
 
   /* ── TABLES ── */
   .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  table { width: 100%; border-collapse: collapse; font-size:var(--xs); }
   thead tr { background: var(--navy); }
   thead th {
     padding: 0.75rem 1rem;
     text-align: left;
-    font-family: 'Inter', sans-serif;
-    font-weight: 600; font-size: 0.82rem;
+    font-family:Archivo,sans-serif;
+    font-weight: 600; font-size:var(--xs);
     color: white;
     border: 1px solid rgba(255,255,255,0.1);
   }
@@ -463,7 +396,7 @@
   tbody tr:nth-child(even) { background: white; }
   tbody td {
     padding: 0.75rem 1rem;
-    border: 1px solid #e0dbd4;
+    border: 1px solid #C9D5D7;
     vertical-align: top;
     line-height: 1.55;
     color: var(--charcoal);
@@ -479,8 +412,8 @@
   }
   .stage-card {
     background: white;
-    border: 1px solid #e0dbd4;
-    border-radius: 6px;
+    border: 1px solid #C9D5D7;
+    border-radius:0;
     padding: 1.25rem;
     position: relative;
   }
@@ -490,19 +423,19 @@
     background: var(--teal-light);
   }
   .stage-num {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.6rem; font-weight: 700;
+    font-family:Archivo,sans-serif;
+    font-size:var(--m); font-weight: 700;
     color: var(--sand); line-height: 1;
     margin-bottom: 0.4rem;
   }
   .stage-card.active .stage-num { color: var(--teal); }
   .stage-name {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.82rem; font-weight: 600;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
     color: var(--navy); margin-bottom: 0.5rem;
   }
   .stage-card.active .stage-name { color: var(--teal); }
-  .stage-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; }
+  .stage-desc { font-size:var(--xs); color: var(--text-secondary); line-height: 1.5; }
 
   /* ── QUOTES ── */
   .quote-block {
@@ -511,7 +444,7 @@
   }
   .quote-block blockquote {
     font-style: italic;
-    font-size: 0.92rem;
+    font-size:var(--xs);
     color: var(--exec-blue);
     padding: 0.5rem 1rem;
     border-left: none;
@@ -527,17 +460,17 @@
   }
   .index-card {
     background: white;
-    border: 1px solid #e0dbd4;
-    border-radius: 6px;
+    border: 1px solid #C9D5D7;
+    border-radius:0;
     padding: 1rem 1.1rem;
     border-top: 3px solid var(--teal);
   }
   .index-card-title {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.82rem; font-weight: 600;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
     color: var(--navy); margin-bottom: 0.35rem;
   }
-  .index-card-q { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5; }
+  .index-card-q { font-size:var(--xs); color: var(--text-secondary); line-height: 1.5; }
 
   /* ── SCORE BANDS ── */
   .score-grid {
@@ -549,7 +482,7 @@
   @media (max-width: 600px) { .score-grid { grid-template-columns: 1fr 1fr; } }
   .score-band {
     padding: 1rem;
-    border-radius: 6px;
+    border-radius:0;
     text-align: center;
   }
   .score-band.exposed { background: #fdecea; border-top: 3px solid #c0392b; }
@@ -557,33 +490,33 @@
   .score-band.progressing { background: #e8f4ea; border-top: 3px solid #27ae60; }
   .score-band.adaptive { background: var(--teal-light); border-top: 3px solid var(--teal); }
   .score-range {
-    font-family: 'Sora', sans-serif;
-    font-size: 1.2rem; font-weight: 700;
+    font-family:Archivo,sans-serif;
+    font-size:var(--m); font-weight: 700;
     margin-bottom: 0.25rem;
   }
   .score-band.exposed .score-range { color: #c0392b; }
   .score-band.emerging .score-range { color: #e67e22; }
   .score-band.progressing .score-range { color: #27ae60; }
   .score-band.adaptive .score-range { color: var(--teal); }
-  .score-label { font-family: 'Sora', sans-serif; font-size: 0.78rem; font-weight: 600; color: var(--charcoal); margin-bottom: 0.4rem; }
-  .score-desc { font-size: 0.75rem; color: var(--text-secondary); line-height: 1.4; }
+  .score-label { font-family:Archivo,sans-serif; font-size:var(--xs); font-weight: 600; color: var(--charcoal); margin-bottom: 0.4rem; }
+  .score-desc { font-size:var(--xs); color: var(--text-secondary); line-height: 1.4; }
 
   /* ── PLACEHOLDER ── */
   .placeholder-box {
     border: 2px dashed var(--sand);
-    border-radius: 6px;
+    border-radius:0;
     padding: 2rem;
     background: var(--sand-light);
     text-align: center;
     margin: 1.5rem 0;
   }
   .placeholder-box .placeholder-label {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.75rem; font-weight: 600;
-    color: var(--teal); letter-spacing: 0.1em; text-transform: uppercase;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 600;
+    color: var(--teal);  
     margin-bottom: 0.75rem;
   }
-  .placeholder-box p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0; }
+  .placeholder-box p { font-size:var(--xs); color: var(--text-secondary); margin-bottom: 0; }
 
   /* ── ACTIONS ── */
   .action-list { list-style: none; margin: 1.5rem 0; }
@@ -592,18 +525,18 @@
     grid-template-columns: 2rem 1fr;
     gap: 1rem;
     padding: 1rem 0;
-    border-bottom: 1px solid #e0dbd4;
+    border-bottom: 1px solid #C9D5D7;
     align-items: start;
   }
   .action-item:last-child { border-bottom: none; }
   .action-num {
-    font-family: 'Sora', sans-serif;
-    font-size: 1rem; font-weight: 700;
+    font-family:Archivo,sans-serif;
+    font-size:var(--s); font-weight: 700;
     color: var(--teal);
     padding-top: 0.15rem;
   }
-  .action-title { font-weight: 600; font-size: 0.95rem; color: var(--navy); margin-bottom: 0.25rem; }
-  .action-desc { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: 0; }
+  .action-title { font-weight: 600; font-size:var(--s); color: var(--navy); margin-bottom: 0.25rem; }
+  .action-desc { font-size:var(--xs); color: var(--text-secondary); line-height: 1.55; margin-bottom: 0; }
 
   /* ── ABOUT ── */
   .about-band {
@@ -613,30 +546,30 @@
   }
   .about-inner { max-width: 800px; margin: 0 auto; padding: 0 2.5rem; }
   .about-band .callout-label { color: var(--teal); }
-  .about-band p { color: #d0d0d0; font-size: 0.95rem; }
+  .about-band p { color: #d0d0d0; font-size:var(--s); }
 
   /* ── FOOTER ── */
   .footer {
-    background: #0e1114;
+    background: #10262C;
     padding: 2rem 0;
     text-align: center;
   }
   .footer-inner { max-width: 800px; margin: 0 auto; padding: 0 2.5rem; }
   .footer-logo {
-    font-family: 'Sora', sans-serif;
-    font-size: 0.9rem; font-weight: 700;
-    color: #F2F2F2; letter-spacing: 0.08em;
+    font-family:Archivo,sans-serif;
+    font-size:var(--xs); font-weight: 700;
+    color: #F2F2F2; 
     margin-bottom: 0.5rem;
   }
   .footer-logo span { color: var(--teal); }
-  .footer-meta { font-size: 0.75rem; color: #666; }
+  .footer-meta { font-size:var(--xs); color: #50656B; }
 
   /* ── SOURCE NOTES ── */
   .source-list { list-style: none; }
   .source-list li {
     padding: 0.5rem 0 0.5rem 1.25rem;
-    border-bottom: 1px solid #e0dbd4;
-    font-size: 0.82rem;
+    border-bottom: 1px solid #C9D5D7;
+    font-size:var(--xs);
     color: var(--text-secondary);
     line-height: 1.55;
     position: relative;
@@ -650,9 +583,9 @@
   /* ── WORKSHEET ── */
   .worksheet-table tbody td:nth-child(2) {
     text-align: center;
-    font-size: 0.85rem;
+    font-size:var(--xs);
     color: var(--sand);
-    letter-spacing: 0.15em;
+    
     min-width: 120px;
   }
 
@@ -673,8 +606,8 @@
 
     body {
       background: white;
-      color: #1C1F24;
-      font-size: 9.2pt;
+      color: #10262C;
+      font-size:9.2pt;
       line-height: 1.42;
     }
 
@@ -709,12 +642,12 @@
     }
 
     .cover-title {
-      font-size: 31pt;
+      font-size:31pt;
       margin-bottom: 7mm;
     }
 
     .cover-subtitle {
-      font-size: 10.5pt;
+      font-size:10.5pt;
       max-width: 145mm;
       margin-bottom: 8mm;
     }
@@ -726,15 +659,15 @@
     .byline-avatar {
       width: 34px;
       height: 34px;
-      font-size: 8pt;
+      font-size:8pt;
     }
 
     .byline-name {
-      font-size: 8.5pt;
+      font-size:8.5pt;
     }
 
     .byline-role {
-      font-size: 7.5pt;
+      font-size:7.5pt;
     }
 
     .cover-thesis {
@@ -743,13 +676,13 @@
     }
 
     .cover-thesis p {
-      font-size: 8.8pt;
+      font-size:8.8pt;
     }
 
     .toc-section {
       padding: 0 0 7mm;
       background: white;
-      border-bottom: 1px solid #D9CDBF;
+      border-bottom: 1px solid #C9D5D7;
       page-break-after: auto;
       break-after: auto;
     }
@@ -767,7 +700,7 @@
     }
 
     .toc-list a {
-      font-size: 8.5pt;
+      font-size:8.5pt;
     }
 
     main {
@@ -776,7 +709,7 @@
 
     .section {
       padding: 0 0 7mm;
-      border-bottom: 1px solid #D9CDBF;
+      border-bottom: 1px solid #C9D5D7;
       page-break-inside: auto;
       break-inside: auto;
     }
@@ -792,12 +725,12 @@
     .section-eyebrow,
     .callout-label,
     .case-study-label {
-      font-size: 7.5pt;
+      font-size:7.5pt;
       margin-bottom: 2mm;
     }
 
     .section-title {
-      font-size: 14.5pt;
+      font-size:14.5pt;
       margin-bottom: 4mm;
       padding-bottom: 2.5mm;
       break-after: avoid;
@@ -805,12 +738,12 @@
     }
 
     .subsection-title {
-      font-size: 10.5pt;
+      font-size:10.5pt;
       margin: 5mm 0 2.5mm;
     }
 
     .sub2-title {
-      font-size: 9.2pt;
+      font-size:9.2pt;
       margin: 4mm 0 2mm;
     }
 
@@ -829,7 +762,7 @@
     }
 
     p {
-      font-size: 9.2pt;
+      font-size:9.2pt;
       margin-bottom: 2.6mm;
     }
 
@@ -853,7 +786,7 @@
     }
 
     .pull-quote {
-      font-size: 9.8pt;
+      font-size:9.8pt;
     }
 
     .callout p,
@@ -863,11 +796,11 @@
     .stage-desc,
     .index-card-q,
     .score-desc {
-      font-size: 8.5pt;
+      font-size:8.5pt;
     }
 
     .case-study-title {
-      font-size: 9.5pt;
+      font-size:9.5pt;
       margin-bottom: 2.5mm;
     }
 
@@ -887,7 +820,7 @@
     }
 
     table {
-      font-size: 7.6pt;
+      font-size:7.6pt;
       page-break-inside: auto;
     }
 
@@ -912,7 +845,7 @@
     }
 
     .about-band {
-      background: #1C1F24;
+      background: #10262C;
       margin-top: 6mm;
       padding: 8mm 0;
     }
@@ -922,10 +855,15 @@
     }
 
     .source-list li {
-      font-size: 7.4pt;
+      font-size:7.4pt;
       margin-bottom: 1.7mm;
     }
   }
+
+body{background:#fff}.E .cover{background:#0B3A43;padding-top:132px}.E .cover:before{background:#DF2540}.E .cover-title{font-size:var(--xl);line-height:.94;max-width:none}.E .cover-title span{color:#FF6373}.E .cover-series,.E .cover-thesis-label{color:#5FD0D3}.E .cover-subtitle,.E .byline-role,.E .cover-thesis p{color:#fff}.E .cover-thesis{border-left-color:#5FD0D3;background:rgba(255,255,255,.07)}.E .byline-avatar{background:#DF2540}
+.E .cover-inner{max-width:900px}.E .section-title{font-size:var(--l);line-height:1;margin-bottom:28px;padding-bottom:16px}.E .cover-title{margin-bottom:20px}.E .cover-subtitle{font-size:var(--m);line-height:1.4;margin-bottom:32px;max-width:none}.E .footer{display:none}.E .float-fab{min-height:44px;font-size:var(--xs)}.E p{color:inherit}.E .cover p,.E .cover-inner a{color:#fff}.E .cover-inner a{background:#DF2540!important;border-radius:32px!important}.E .page p,.E .callout p{margin-bottom:1.1em}
+@media (max-width:860px){.E .cover{padding-top:104px}}
+@media print{.nv,.skip,.E footer{display:none!important}}
 </style>
 <!-- schema:start -->
 <script type="application/ld+json">
@@ -1057,19 +995,8 @@
 </head>
 <body>
 
-<!-- NAV -->
-<nav class="s-nav">
-  <div class="wrap">
-    <a class="s-logo" href="https://corbelle.ai/">Corbelle</a>
-    <ul class="s-nav-links">
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="method.html">The Method</a></li>
-      <li><a href="/tools">Tools</a></li>
-      <li><a class="s-nav-cta" href="contact.html">Get in touch</a></li>
-    </ul>
-  </div>
-</nav>
+<!-- top:start --><div class="E">
+<a class="skip" href="#main">Skip to content</a><header class="nv"><div class="w"><a class="lg" href="/" aria-label="Corbelle home"><img src="/assets/site/logo.png" width="720" height="197" alt="Corbelle"></a><nav id="menu" aria-label="Main"><div class="dd"><button class="db" type="button" aria-expanded="false" aria-controls="what">What we do<svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"></path></svg></button><div class="pn" id="what"><a href="/#what-we-do"><b>Technology decisions</b><span>Every option on one page</span></a><a href="/#problem-first"><b>Problem first, technology second</b><span>Fix the cause before you buy</span></a><a href="/#think-like-a-cfo"><b>Think like a CFO</b><span>Know what it costs you now</span></a><a href="/ai-adoption.html#activation"><b>AI activation</b><span>Get set up with AI</span></a><a href="/ai-adoption.html#training"><b>Executive AI training</b><span>Start with the people at the top</span></a><a href="/ai-adoption.html#adoption"><b>AI adoption</b><span>Get everyone using it</span></a></div></div><a href="/proof.html">Proof</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></nav><a class="nb" href="https://cal.com/brennie/30min" target="_blank" rel="noopener">Book a call</a><button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div></header><main id="main"><!-- top:end -->
 <button class="float-fab share-fab" type="button" onclick="shareReport()">Share</button>
 <button class="float-fab print-fab" type="button" onclick="window.print()">Print PDF</button>
 
@@ -1077,7 +1004,7 @@
 <div class="cover" id="top">
   <div class="cover-inner">
     <div class="cover-series">Corbelle Research Series &nbsp;|&nbsp; 2026</div>
-    <h1 class="cover-title">The Performance<br><span>Ceiling</span></h1>
+    <h1 class="cover-title">The Performance <span>Ceiling</span></h1>
     <p class="cover-subtitle">Why performance brands are about to repeat financial services' most expensive technology mistakes</p>
     <div class="cover-byline">
       <div class="byline-avatar">BE</div>
@@ -1090,7 +1017,7 @@
       <div class="cover-thesis-label">Core thesis</div>
       <p>The next generation of performance brands will not be defined by who adopts AI first. It will be defined by who builds the decision capability to avoid expensive technology mistakes before complexity becomes a ceiling on growth.</p>
     <div style="margin-top:1.5rem">
-      <a href="#appendix" onclick="document.getElementById('appendix').scrollIntoView({behavior:'smooth'});return false;" style="display:inline-flex;align-items:center;gap:0.6rem;background:#0E5A64;color:white;font-family:'Sora',sans-serif;font-size:0.88rem;font-weight:700;padding:0.8rem 1.75rem;border-radius:5px;text-decoration:none;transition:background 0.15s" onmouseover="this.style.background='#0f6872'" onmouseout="this.style.background='#0E5A64'">Take the Diagnostic <span style="font-size:1rem">↓</span></a>
+      <a href="#appendix" onclick="document.getElementById('appendix').scrollIntoView({behavior:'smooth'});return false;" style="display:inline-flex;align-items:center;gap:0.6rem;background:#0B3A43;color:white;font-family:Archivo,sans-serif;font-size:var(--xs);font-weight:700;padding:0.8rem 1.75rem;border-radius:0;text-decoration:none;transition:background 0.15s" onmouseover="this.style.background='#0B3A43'" onmouseout="this.style.background='#0B3A43'">Take the Diagnostic <span style="font-size:var(--s)">↓</span></a>
     </div>
     </div>
   </div>
@@ -1119,7 +1046,7 @@
 </div>
 
 <!-- MAIN CONTENT -->
-<main>
+<div class="paper">
 
 <!-- 1. EXECUTIVE SUMMARY -->
 <div class="section" id="s1">
@@ -1196,7 +1123,7 @@
   <div class="callout" style="margin-bottom:1.5rem">
         <div class="callout-label">Validation from the field</div>
         <p style="font-style:italic;margin-bottom:0.6rem">"I also think that the participation events and performance brands are about a decade behind where financial services firms were in terms of the investment and the exposure. It&#x27;s an exciting time ahead especially if you can catch the front of the wave."</p>
-        <p style="font-size:0.82rem;color:#4a4e54;margin-bottom:0">Co-Founder, Ultra X &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7470007964251181056/?dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287470022380002914305%2Curn%3Ali%3Aactivity%3A7470007964251181056%29&amp;dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287470130489551515649%2Curn%3Ali%3Aactivity%3A7470007964251181056%29" target="_blank" rel="noopener" style="color:#0E5A64;text-decoration:none;border-bottom:1px solid rgba(14,90,100,0.35)">LinkedIn comment</a>, 2026</p>
+        <p style="font-size:var(--xs);color:#50656B;margin-bottom:0">Co-Founder, Ultra X &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7470007964251181056/?dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287470022380002914305%2Curn%3Ali%3Aactivity%3A7470007964251181056%29&amp;dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287470130489551515649%2Curn%3Ali%3Aactivity%3A7470007964251181056%29" target="_blank" rel="noopener" style="color:#0B3A43;text-decoration:none;border-bottom:1px solid rgba(14,90,100,0.35)">LinkedIn comment</a>, 2026</p>
       </div>
       <h3 class="subsection-title">What is not proven</h3>
   <p>There is no single public benchmark that directly compares performance brands against financial services across AI maturity, data maturity, governance maturity, technology spend and decision quality. Some performance brands are highly mature — WHOOP, Garmin, Strava, Oura and other technology-native businesses are better understood as technology companies operating in the performance ecosystem. The Corbelle opportunity is strongest among commercially led scaling brands that are not technology-native.</p>
@@ -1466,23 +1393,23 @@
 
 
 <!-- APPENDIX: INTERACTIVE DIAGNOSTIC -->
-<div class="section" id="appendix" style="background:#0A0A0A;padding:0;border-bottom:none">
-<div style="background:#0A0A0A;padding:4rem 0 5rem">
+<div class="section" id="appendix" style="background:#10262C;padding:0;border-bottom:none">
+<div style="background:#10262C;padding:4rem 0 5rem">
   <div class="page">
-    <div class="section-eyebrow" style="color:#0E5A64">Performance Ceiling Index</div>
-    <h2 class="section-title" style="color:#F2F2F2;border-bottom-color:#0E5A64">Take the diagnostic</h2>
+    <div class="section-eyebrow" style="color:#0B3A43">Performance Ceiling Index</div>
+    <h2 class="section-title" style="color:#F2F2F2;border-bottom-color:#0B3A43">Take the diagnostic</h2>
     <p style="color:rgba(242,242,242,0.65);margin-bottom:2rem">Sixteen scenario questions scored across eight dimensions. Takes under five minutes. Your results include a personalised radar chart, dimension scores, and a prioritised action list — generated from what you actually answered, not a generic template.</p>
   </div>
 
   <div id="pci-widget" style="max-width:800px;margin:0 auto;padding:0 2.5rem">
     <!-- STEP: INTRO -->
     <div class="pci-step active" id="pci-intro">
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid rgba(255,255,255,0.09);border-radius:8px;overflow:hidden;margin-bottom:2rem">
-        <div style="padding:1.1rem 1.25rem;border-right:1px solid rgba(255,255,255,0.09)"><div style="font-family:'Sora',sans-serif;font-size:1.8rem;font-weight:700;color:#0E5A64;line-height:1;margin-bottom:0.3rem">8</div><div style="font-size:0.75rem;color:rgba(242,242,242,0.4)">dimensions</div></div>
-        <div style="padding:1.1rem 1.25rem;border-right:1px solid rgba(255,255,255,0.09)"><div style="font-family:'Sora',sans-serif;font-size:1.8rem;font-weight:700;color:#0E5A64;line-height:1;margin-bottom:0.3rem">16</div><div style="font-size:0.75rem;color:rgba(242,242,242,0.4)">questions</div></div>
-        <div style="padding:1.1rem 1.25rem"><div style="font-family:'Sora',sans-serif;font-size:1.8rem;font-weight:700;color:#0E5A64;line-height:1;margin-bottom:0.3rem">&lt;5</div><div style="font-size:0.75rem;color:rgba(242,242,242,0.4)">minutes</div></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid rgba(255,255,255,0.09);border-radius:0;overflow:hidden;margin-bottom:2rem">
+        <div style="padding:1.1rem 1.25rem;border-right:1px solid rgba(255,255,255,0.09)"><div style="font-family:Archivo,sans-serif;font-size:var(--m);font-weight:700;color:#0B3A43;line-height:1;margin-bottom:0.3rem">8</div><div style="font-size:var(--xs);color:rgba(242,242,242,0.4)">dimensions</div></div>
+        <div style="padding:1.1rem 1.25rem;border-right:1px solid rgba(255,255,255,0.09)"><div style="font-family:Archivo,sans-serif;font-size:var(--m);font-weight:700;color:#0B3A43;line-height:1;margin-bottom:0.3rem">16</div><div style="font-size:var(--xs);color:rgba(242,242,242,0.4)">questions</div></div>
+        <div style="padding:1.1rem 1.25rem"><div style="font-family:Archivo,sans-serif;font-size:var(--m);font-weight:700;color:#0B3A43;line-height:1;margin-bottom:0.3rem">&lt;5</div><div style="font-size:var(--xs);color:rgba(242,242,242,0.4)">minutes</div></div>
       </div>
-      <button onclick="pciBegin()" style="display:inline-flex;align-items:center;gap:0.75rem;background:#0E5A64;color:white;font-family:'Sora',sans-serif;font-size:0.95rem;font-weight:700;padding:1rem 2.25rem;border:none;border-radius:6px;cursor:pointer;transition:background 0.15s" onmouseover="this.style.background='#0f6872'" onmouseout="this.style.background='#0E5A64'">Begin the diagnostic <span style="font-size:1.1rem">→</span></button>
+      <button onclick="pciBegin()" style="display:inline-flex;align-items:center;gap:0.75rem;background:#0B3A43;color:white;font-family:Archivo,sans-serif;font-size:var(--s);font-weight:700;padding:1rem 2.25rem;border:none;border-radius:0;cursor:pointer;transition:background 0.15s" onmouseover="this.style.background='#0B3A43'" onmouseout="this.style.background='#0B3A43'">Begin the diagnostic <span style="font-size:var(--s)">→</span></button>
       <a href="#top" class="back-to-top diagnostic-back-to-top">Back to top</a>
     </div>
 
@@ -1490,84 +1417,84 @@
     <div class="pci-step" id="pci-q" style="display:none">
       <div id="pci-segs" style="display:flex;gap:3px;margin-bottom:1.75rem"></div>
       <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem">
-        <div id="pci-dim-chip" style="font-size:0.62rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:0.28rem 0.65rem;border-radius:3px;background:rgba(14,90,100,0.12);color:#0E5A64;border:1px solid rgba(14,90,100,0.3)">Strategic alignment</div>
-        <div style="font-size:0.7rem;color:rgba(242,242,242,0.45)"><span id="pci-num">1</span><span style="opacity:0.5"> / 16</span></div>
+        <div id="pci-dim-chip" style="font-size:var(--xs);font-weight:600;padding:0.28rem 0.65rem;border-radius:0;background:rgba(14,90,100,0.12);color:#0B3A43;border:1px solid rgba(14,90,100,0.3)">Strategic alignment</div>
+        <div style="font-size:var(--xs);color:rgba(242,242,242,0.45)"><span id="pci-num">1</span><span style="opacity:0.5"> / 16</span></div>
       </div>
-      <div id="pci-qtext" style="font-family:'Sora',sans-serif;font-size:clamp(1.1rem,2.5vw,1.4rem);font-weight:600;line-height:1.35;color:#F2F2F2;margin-bottom:1.75rem;min-height:3rem"></div>
+      <div id="pci-qtext" style="font-family:Archivo,sans-serif;font-size:var(--m);font-weight:600;line-height:1.35;color:#F2F2F2;margin-bottom:1.75rem;min-height:3rem"></div>
       <div id="pci-opts" style="display:flex;flex-direction:column;gap:0.6rem;margin-bottom:1.5rem"></div>
       <div style="border-top:1px solid rgba(255,255,255,0.09);padding:1rem 0 0.5rem;display:flex;align-items:center;gap:1rem">
-        <button id="pci-back" onclick="pciBack()" disabled style="background:transparent;border:1px solid #e0dbd4;color:#6b7178;font-size:0.82rem;padding:0.55rem 1rem;border-radius:5px;cursor:pointer;transition:all 0.15s">← Back</button>
-        <span id="pci-hint" style="font-size:0.72rem;color:rgba(242,242,242,0.35);margin-left:0.5rem">Pick the option that fits best</span>
-        <button id="pci-next" onclick="pciNext()" disabled style="margin-left:auto;background:#0E5A64;border:none;color:white;font-family:'Sora',sans-serif;font-size:0.85rem;font-weight:600;padding:0.6rem 1.4rem;border-radius:5px;cursor:pointer;opacity:0.3;transition:all 0.15s">Next →</button>
+        <button id="pci-back" onclick="pciBack()" disabled style="background:transparent;border:1px solid #C9D5D7;color:#50656B;font-size:var(--xs);padding:0.55rem 1rem;border-radius:0;cursor:pointer;transition:all 0.15s">← Back</button>
+        <span id="pci-hint" style="font-size:var(--xs);color:rgba(242,242,242,0.35);margin-left:0.5rem">Pick the option that fits best</span>
+        <button id="pci-next" onclick="pciNext()" disabled style="margin-left:auto;background:#0B3A43;border:none;color:white;font-family:Archivo,sans-serif;font-size:var(--xs);font-weight:600;padding:0.6rem 1.4rem;border-radius:0;cursor:pointer;opacity:0.3;transition:all 0.15s">Next →</button>
       </div>
     </div>
 
     <!-- STEP: EMAIL GATE -->
     <div class="pci-step" id="pci-gate" style="display:none">
       <div style="text-align:center;margin-bottom:2rem">
-        <div style="font-size:0.65rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#0E5A64;margin-bottom:0.75rem">Almost there</div>
-        <div style="font-family:'Sora',sans-serif;font-size:1.5rem;font-weight:700;color:#F2F2F2;margin-bottom:0.5rem">Your results are ready</div>
-        <div style="font-size:0.88rem;color:rgba(242,242,242,0.5);line-height:1.6;max-width:420px;margin:0 auto">Enter your details to unlock your personalised Performance Ceiling Index — including radar chart, dimension scores, and priority actions.</div>
+        <div style="font-size:var(--xs);font-weight:600;color:#0B3A43;margin-bottom:0.75rem">Almost there</div>
+        <div style="font-family:Archivo,sans-serif;font-size:var(--m);font-weight:700;color:#F2F2F2;margin-bottom:0.5rem">Your results are ready</div>
+        <div style="font-size:var(--xs);color:rgba(242,242,242,0.5);line-height:1.6;max-width:420px;margin:0 auto">Enter your details to unlock your personalised Performance Ceiling Index — including radar chart, dimension scores, and priority actions.</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:0.85rem;margin-bottom:1.5rem">
         <div>
-          <label style="display:block;font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Your name</label>
-          <input id="pci-fname" type="text" placeholder="First name" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:5px;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:0.9rem;font-family:'Inter',sans-serif;outline:none" onfocus="this.style.borderColor='#0E5A64'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
+          <label style="display:block;font-size:var(--xs);font-weight:600;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Your name</label>
+          <input id="pci-fname" type="text" placeholder="First name" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:0;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:var(--xs);font-family:Archivo,sans-serif;outline:none" onfocus="this.style.borderColor='#0B3A43'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
         </div>
         <div>
-          <label style="display:block;font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Job title</label>
-          <input id="pci-title" type="text" placeholder="Founder / COO / CEO" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:5px;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:0.9rem;font-family:'Inter',sans-serif;outline:none" onfocus="this.style.borderColor='#0E5A64'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
+          <label style="display:block;font-size:var(--xs);font-weight:600;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Job title</label>
+          <input id="pci-title" type="text" placeholder="Founder / COO / CEO" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:0;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:var(--xs);font-family:Archivo,sans-serif;outline:none" onfocus="this.style.borderColor='#0B3A43'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
         </div>
         <div>
-          <label style="display:block;font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Work email <span style="color:#e74c3c">*</span></label>
-          <input id="pci-email" type="email" placeholder="you@yourcompany.com" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:5px;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:0.9rem;font-family:'Inter',sans-serif;outline:none" onfocus="this.style.borderColor='#0E5A64'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
-          <div id="pci-email-err" style="font-size:0.75rem;color:#e74c3c;margin-top:0.35rem;display:none">Please enter a valid email address</div>
+          <label style="display:block;font-size:var(--xs);font-weight:600;color:rgba(242,242,242,0.5);margin-bottom:0.4rem">Work email <span style="color:#e74c3c">*</span></label>
+          <input id="pci-email" type="email" placeholder="you@yourcompany.com" style="width:100%;background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.15);border-radius:0;padding:0.7rem 0.9rem;color:#F2F2F2;font-size:var(--xs);font-family:Archivo,sans-serif;outline:none" onfocus="this.style.borderColor='#0B3A43'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
+          <div id="pci-email-err" style="font-size:var(--xs);color:#e74c3c;margin-top:0.35rem;display:none">Please enter a valid email address</div>
         </div>
       </div>
-      <button id="pci-submit" onclick="pciGateSubmit()" style="width:100%;background:#0E5A64;border:none;color:white;font-family:'Sora',sans-serif;font-size:0.95rem;font-weight:700;padding:1rem;border-radius:6px;cursor:pointer;margin-bottom:0.75rem;transition:background 0.15s" onmouseover="this.style.background='#0f6872'" onmouseout="this.style.background='#0E5A64'">See my results →</button>
-      <div id="pci-submit-err" style="font-size:0.75rem;color:#e74c3c;text-align:center;margin:-0.25rem 0 0.75rem;display:none">Something went wrong. Please try again.</div>
-      <p style="font-size:0.72rem;color:rgba(242,242,242,0.3);text-align:center">Corbelle will only use your details to send you relevant research and insights. No spam.</p>
+      <button id="pci-submit" onclick="pciGateSubmit()" style="width:100%;background:#0B3A43;border:none;color:white;font-family:Archivo,sans-serif;font-size:var(--s);font-weight:700;padding:1rem;border-radius:0;cursor:pointer;margin-bottom:0.75rem;transition:background 0.15s" onmouseover="this.style.background='#0B3A43'" onmouseout="this.style.background='#0B3A43'">See my results →</button>
+      <div id="pci-submit-err" style="font-size:var(--xs);color:#e74c3c;text-align:center;margin:-0.25rem 0 0.75rem;display:none">Something went wrong. Please try again.</div>
+      <p style="font-size:var(--xs);color:rgba(242,242,242,0.3);text-align:center">Corbelle will only use your details to send you relevant research and insights. No spam.</p>
     </div>
 
     <!-- STEP: RESULTS -->
-    <div class="pci-step" id="pci-results" style="display:none;background:#FFF7F7;border-radius:8px;padding:2rem;border:1px solid #e0dbd4">
+    <div class="pci-step" id="pci-results" style="display:none;background:#fff;border-radius:0;padding:2rem;border:1px solid #C9D5D7">
       <div style="border-bottom:1px solid rgba(255,255,255,0.09);padding-bottom:1.5rem;margin-bottom:1.5rem">
-        <div style="font-size:0.62rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#0E5A64;margin-bottom:0.6rem">Your Performance Ceiling Index</div>
-        <div id="pci-r-greeting" style="font-size:0.9rem;color:rgba(242,242,242,0.55);margin-bottom:0.5rem"></div>
-        <div id="pci-r-profile" style="font-family:'Sora',sans-serif;font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:700;color:#F2F2F2;margin-bottom:0.5rem"></div>
+        <div style="font-size:var(--xs);font-weight:600;color:#0B3A43;margin-bottom:0.6rem">Your Performance Ceiling Index</div>
+        <div id="pci-r-greeting" style="font-size:var(--xs);color:rgba(242,242,242,0.55);margin-bottom:0.5rem"></div>
+        <div id="pci-r-profile" style="font-family:Archivo,sans-serif;font-size:var(--l);font-weight:700;color:#F2F2F2;margin-bottom:0.5rem"></div>
         <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-top:0.5rem">
-          <div id="pci-r-score" style="font-family:'Sora',sans-serif;font-size:2rem;font-weight:700;color:#0E5A64;line-height:1"></div>
-          <div style="font-size:0.95rem;color:rgba(242,242,242,0.4);align-self:flex-end;margin-bottom:3px">/ 40</div>
+          <div id="pci-r-score" style="font-family:Archivo,sans-serif;font-size:var(--l);font-weight:700;color:#0B3A43;line-height:1"></div>
+          <div style="font-size:var(--s);color:rgba(242,242,242,0.4);align-self:flex-end;margin-bottom:3px">/ 40</div>
           <div id="pci-r-badge"></div>
         </div>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.25rem">
-        <div style="background:white;border:1px solid #e0dbd4;border-radius:8px;padding:1.25rem">
-          <div style="font-size:0.62rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#6b7178;margin-bottom:1rem">Capability radar</div>
+        <div style="background:white;border:1px solid #C9D5D7;border-radius:0;padding:1.25rem">
+          <div style="font-size:var(--xs);font-weight:600;color:#50656B;margin-bottom:1rem">Capability radar</div>
           <canvas id="pci-radar" role="img" aria-label="Radar chart of Performance Ceiling Index scores" style="width:100%"></canvas>
         </div>
-        <div style="background:white;border:1px solid #e0dbd4;border-radius:8px;padding:1.25rem">
-          <div style="font-size:0.62rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#6b7178;margin-bottom:1rem">Dimension scores</div>
+        <div style="background:white;border:1px solid #C9D5D7;border-radius:0;padding:1.25rem">
+          <div style="font-size:var(--xs);font-weight:600;color:#50656B;margin-bottom:1rem">Dimension scores</div>
           <div id="pci-r-dims"></div>
         </div>
       </div>
-      <div style="background:rgba(14,90,100,0.07);border:1px solid rgba(14,90,100,0.2);border-top:2px solid #0E5A64;border-radius:0 0 8px 8px;padding:1.5rem 1.75rem;margin-bottom:1.25rem">
-        <div style="font-size:0.62rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0E5A64;margin-bottom:0.85rem">Corbelle read</div>
-        <div id="pci-r-commentary" style="font-size:0.9rem;line-height:1.8;color:rgba(242,242,242,0.8)"></div>
+      <div style="background:rgba(14,90,100,0.07);border:1px solid rgba(14,90,100,0.2);border-top:2px solid #0B3A43;border-radius:0;padding:1.5rem 1.75rem;margin-bottom:1.25rem">
+        <div style="font-size:var(--xs);font-weight:600;color:#0B3A43;margin-bottom:0.85rem">Corbelle read</div>
+        <div id="pci-r-commentary" style="font-size:var(--xs);line-height:1.8;color:rgba(242,242,242,0.8)"></div>
       </div>
       <div style="margin-bottom:1.5rem">
-        <div style="font-family:'Sora',sans-serif;font-size:0.88rem;font-weight:600;color:#1C1F24;margin-bottom:0.85rem">Where to focus first</div>
+        <div style="font-family:Archivo,sans-serif;font-size:var(--xs);font-weight:600;color:#10262C;margin-bottom:0.85rem">Where to focus first</div>
         <div id="pci-r-priorities"></div>
       </div>
-      <div style="display:grid;grid-template-columns:1fr auto;gap:1.25rem;align-items:center;background:white;border:1px solid #e0dbd4;border-radius:8px;padding:1.5rem 1.75rem;margin-bottom:1rem">
+      <div style="display:grid;grid-template-columns:1fr auto;gap:1.25rem;align-items:center;background:white;border:1px solid #C9D5D7;border-radius:0;padding:1.5rem 1.75rem;margin-bottom:1rem">
         <div>
-          <div style="font-size:0.62rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0E5A64;margin-bottom:0.4rem">Next step</div>
-          <div style="font-family:'Sora',sans-serif;font-size:0.95rem;font-weight:600;color:#1C1F24;margin-bottom:0.35rem">Turn this into a sequenced action plan</div>
-          <div style="font-size:0.8rem;color:#4a4e54;line-height:1.6">A 45-minute conversation with Corbelle identifies which decisions to pause, which to accelerate, and where the ceiling is forming fastest.</div>
+          <div style="font-size:var(--xs);font-weight:600;color:#0B3A43;margin-bottom:0.4rem">Next step</div>
+          <div style="font-family:Archivo,sans-serif;font-size:var(--s);font-weight:600;color:#10262C;margin-bottom:0.35rem">Turn this into a sequenced action plan</div>
+          <div style="font-size:var(--xs);color:#50656B;line-height:1.6">A 45-minute conversation with Corbelle identifies which decisions to pause, which to accelerate, and where the ceiling is forming fastest.</div>
         </div>
         <div style="display:flex;flex-direction:column;gap:0.5rem;flex-shrink:0">
-          <button onclick="window.open('https://corbelle.ai','_blank')" style="background:#0E5A64;border:none;color:white;font-family:'Sora',sans-serif;font-size:0.82rem;font-weight:600;padding:0.7rem 1.4rem;border-radius:5px;cursor:pointer;white-space:nowrap;transition:background 0.15s" onmouseover="this.style.background='#0f6872'" onmouseout="this.style.background='#0E5A64'">Book a call →</button>
-          <button onclick="pciRetake()" style="background:transparent;border:1px solid rgba(255,255,255,0.09);color:rgba(242,242,242,0.45);font-size:0.78rem;padding:0.65rem 1.25rem;border-radius:5px;cursor:pointer;transition:all 0.15s;white-space:nowrap;text-align:center" onmouseover="this.style.color='#1C1F24'" onmouseout="this.style.color='#6b7178'">Retake</button>
+          <button onclick="window.open('https://corbelle.ai','_blank')" style="background:#0B3A43;border:none;color:white;font-family:Archivo,sans-serif;font-size:var(--xs);font-weight:600;padding:0.7rem 1.4rem;border-radius:0;cursor:pointer;white-space:nowrap;transition:background 0.15s" onmouseover="this.style.background='#0B3A43'" onmouseout="this.style.background='#0B3A43'">Book a call →</button>
+          <button onclick="pciRetake()" style="background:transparent;border:1px solid rgba(255,255,255,0.09);color:rgba(242,242,242,0.45);font-size:var(--xs);padding:0.65rem 1.25rem;border-radius:0;cursor:pointer;transition:all 0.15s;white-space:nowrap;text-align:center" onmouseover="this.style.color='#10262C'" onmouseout="this.style.color='#50656B'">Retake</button>
         </div>
       </div>
     </div>
@@ -1687,7 +1614,7 @@
 </div>
 
 
-</main>
+</div>
 
 <!-- ABOUT -->
 <div class="about-band">
@@ -1697,13 +1624,7 @@
   </div>
 </div>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-logo">COR<span>BE</span>LLE</div>
-    <div class="footer-meta">corbelle.ai &nbsp;·&nbsp; The Performance Ceiling &nbsp;·&nbsp; 2026 &nbsp;·&nbsp; Confidential research paper</div>
-  </div>
-</footer>
+<!-- end:start --></main><footer><div class="w"><div class="ft"><div class="fb"><a href="/" aria-label="Corbelle home"><img loading="lazy" src="/assets/site/logo.png" width="720" height="197" alt="Corbelle"></a><p>Good technology decisions for owners and partners.</p><a class="bt" href="https://cal.com/brennie/30min" target="_blank" rel="noopener">Book a 30-minute call</a></div><nav aria-label="Footer"><div><h2>What we do</h2><a href="/#what-we-do">Technology decisions</a><a href="/#problem-first">Problem first</a><a href="/#think-like-a-cfo">Think like a CFO</a><a href="/ai-adoption.html#activation">AI activation</a><a href="/ai-adoption.html#training">Executive AI training</a><a href="/ai-adoption.html#adoption">AI adoption</a></div><div><h2>Company</h2><a href="/about.html">About</a><a href="/proof.html">Proof</a><a href="/insights.html">Articles</a><a href="/tools">Tools</a><a href="https://speaking.brendanellis.com/" target="_blank" rel="noopener">Speaking</a></div><div><h2>Get in touch</h2><a href="/contact.html">Send a message</a><a href="mailto:hello@corbelle.ai">hello@corbelle.ai</a><a href="https://www.linkedin.com/company/corbelleadvisory/" target="_blank" rel="noopener">LinkedIn</a></div></nav></div><div class="fl2"><span>Corbelle Limited. Registered in England and Wales, number 08106968.</span><span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a></span></div></div></footer></div><!-- end:end -->
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script>
@@ -1803,10 +1724,10 @@ function pciUpdateSegs(){
   for(let i=0;i<16;i++){
     const s=document.getElementById('pci-seg'+i);
     if(!s) continue;
-    if(i<pciCur){ s.style.background='#0E5A64'; s.innerHTML=''; }
+    if(i<pciCur){ s.style.background='#0B3A43'; s.innerHTML=''; }
     else if(i===pciCur){
       s.style.background='rgba(14,90,100,0.4)';
-      s.innerHTML='<div style="position:absolute;top:0;left:0;bottom:0;background:#0E5A64;animation:pciSF 0.6s ease forwards"></div>';
+      s.innerHTML='<div style="position:absolute;top:0;left:0;bottom:0;background:#0B3A43;animation:pciSF 0.6s ease forwards"></div>';
     } else { s.style.background='rgba(255,255,255,0.1)'; s.innerHTML=''; }
   }
 }
@@ -1837,11 +1758,11 @@ function pciRenderQ(){
   q.opts.forEach((opt,i)=>{
     const div=document.createElement('div');
     const sel=pciAns[pciCur]===i;
-    const col=opt.s<=2?'#e74c3c':opt.s===3?'#e6990f':'#4ecdc4';
+    const col=opt.s<=2?'#e74c3c':opt.s===3?'#e6990f':'#5FD0D3';
     const bg=opt.s<=2?'rgba(192,57,43,0.15)':opt.s===3?'rgba(212,130,10,0.15)':'rgba(14,90,100,0.2)';
     const sl=opt.s<=2?'Exposed':opt.s===3?'Emerging':'Strong';
-    div.style.cssText=`display:flex;align-items:center;gap:0.85rem;padding:0.85rem 1rem;border:1.5px solid ${sel?'#0E5A64':'rgba(255,255,255,0.1)'};border-radius:7px;cursor:pointer;background:${sel?'rgba(14,90,100,0.15)':'rgba(255,255,255,0.02)'};transition:all 0.15s;user-select:none`;
-    div.innerHTML=`<div style="width:24px;height:24px;border-radius:4px;border:1.5px solid ${sel?'#0E5A64':'rgba(255,255,255,0.2)'};display:flex;align-items:center;justify-content:center;font-size:0.68rem;font-weight:700;color:${sel?'white':'rgba(242,242,242,0.4)'};background:${sel?'#0E5A64':'transparent'};flex-shrink:0;font-family:'Sora',sans-serif;transition:all 0.15s">${keys[i]}</div><div style="font-size:0.88rem;line-height:1.5;color:#F2F2F2;flex:1">${opt.t}</div><div style="font-size:0.6rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.18rem 0.4rem;border-radius:3px;flex-shrink:0;opacity:${sel?1:0};color:${col};background:${bg};transition:opacity 0.2s">${sl}</div>`;
+    div.style.cssText=`display:flex;align-items:center;gap:0.85rem;padding:0.85rem 1rem;border:1.5px solid ${sel?'#0B3A43':'rgba(255,255,255,0.1)'};border-radius:7px;cursor:pointer;background:${sel?'rgba(14,90,100,0.15)':'rgba(255,255,255,0.02)'};transition:all 0.15s;user-select:none`;
+    div.innerHTML=`<div style="width:24px;height:24px;border-radius:0;border:1.5px solid ${sel?'#0B3A43':'rgba(255,255,255,0.2)'};display:flex;align-items:center;justify-content:center;font-size:var(--xs);font-weight:700;color:${sel?'white':'rgba(242,242,242,0.4)'};background:${sel?'#0B3A43':'transparent'};flex-shrink:0;font-family:Archivo,sans-serif;transition:all 0.15s">${keys[i]}</div><div style="font-size:var(--xs);line-height:1.5;color:#F2F2F2;flex:1">${opt.t}</div><div style="font-size:var(--xs);font-weight:600;padding:0.18rem 0.4rem;border-radius:0;flex-shrink:0;opacity:${sel?1:0};color:${col};background:${bg};transition:opacity 0.2s">${sl}</div>`;
     div.addEventListener('mouseover',()=>{ if(!sel) div.style.borderColor='rgba(14,90,100,0.45)'; });
     div.addEventListener('mouseout',()=>{ if(pciAns[pciCur]!==i) div.style.borderColor='rgba(255,255,255,0.1)'; });
     div.addEventListener('click',()=>pciPick(i));
@@ -1939,7 +1860,7 @@ function pciProfileData(t){
   if(t<=15) return {label:'Exposed',bg:'rgba(192,57,43,0.12)',col:'#c0392b',bdr:'rgba(192,57,43,0.3)',badgeStyle:'background:rgba(192,57,43,0.12);color:#c0392b;border:1px solid rgba(192,57,43,0.3)'};
   if(t<=24) return {label:'Emerging',bg:'rgba(200,121,65,0.12)',col:'#c87941',bdr:'rgba(200,121,65,0.3)',badgeStyle:'background:rgba(200,121,65,0.12);color:#c87941;border:1px solid rgba(200,121,65,0.3)'};
   if(t<=32) return {label:'Progressing',bg:'rgba(30,138,74,0.12)',col:'#1e8a4a',bdr:'rgba(30,138,74,0.3)',badgeStyle:'background:rgba(30,138,74,0.12);color:#1e8a4a;border:1px solid rgba(30,138,74,0.3)'};
-  return {label:'Adaptive',bg:'rgba(14,90,100,0.12)',col:'#0E5A64',bdr:'rgba(14,90,100,0.3)',badgeStyle:'background:rgba(14,90,100,0.12);color:#0E5A64;border:1px solid rgba(14,90,100,0.3)'};
+  return {label:'Adaptive',bg:'rgba(14,90,100,0.12)',col:'#0B3A43',bdr:'rgba(14,90,100,0.3)',badgeStyle:'background:rgba(14,90,100,0.12);color:#0B3A43;border:1px solid rgba(14,90,100,0.3)'};
 }
 
 // Pick which framing to use based on which dimension is lowest
@@ -1968,32 +1889,32 @@ function pciBuildResults(){
   // ── LIGHT PANEL: results section on white/warm background ──
   const resultsEl=document.getElementById('pci-results');
   if(resultsEl){
-    resultsEl.style.cssText='display:block;background:#FFF7F7;border-radius:8px;padding:2rem;border:1px solid #e0dbd4;margin-top:1rem';
+    resultsEl.style.cssText='display:block;background:#fff;border-radius:8px;padding:2rem;border:1px solid #C9D5D7;margin-top:1rem';
   }
 
   // Header
   const greetEl=document.getElementById('pci-r-greeting');
   if(greetEl){
     const greeting = fname ? `Here are your results, ${fname}${title?' ('+title+')':''}.` : 'Here are your results.';
-    greetEl.style.cssText='font-size:0.9rem;color:#4a4e54;margin-bottom:0.5rem';
+    greetEl.style.cssText='font-size:var(--xs);color:#50656B;margin-bottom:0.5rem';
     greetEl.textContent=greeting;
   }
   const profEl=document.getElementById('pci-r-profile');
-  if(profEl){ profEl.style.cssText='font-family:\'Sora\',sans-serif;font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:700;color:#1C1F24;margin-bottom:0.5rem'; profEl.textContent='Profile: '+p.label; }
+  if(profEl){ profEl.style.cssText='font-family:\'Sora\',sans-serif;font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:700;color:#10262C;margin-bottom:0.5rem'; profEl.textContent='Profile: '+p.label; }
   const scoreEl=document.getElementById('pci-r-score');
-  if(scoreEl){ scoreEl.style.cssText='font-family:\'Sora\',sans-serif;font-size:2rem;font-weight:700;color:'+p.col+';line-height:1'; scoreEl.textContent=total; }
+  if(scoreEl){ scoreEl.style.cssText='font-family:\'Sora\',sans-serif;font-size:var(--l);font-weight:700;color:'+p.col+';line-height:1'; scoreEl.textContent=total; }
   const denomEl=document.querySelector('#pci-results .r-score-denom');
-  if(denomEl) denomEl.style.color='#6b7178';
+  if(denomEl) denomEl.style.color='#50656B';
   const badgeEl=document.getElementById('pci-r-badge');
-  if(badgeEl){ badgeEl.textContent=p.label; badgeEl.style.cssText='font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:3px;'+p.badgeStyle; }
+  if(badgeEl){ badgeEl.textContent=p.label; badgeEl.style.cssText='font-size:var(--xs);font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:3px;'+p.badgeStyle; }
 
   // Dim bars (dark bars on light bg)
   const dw=document.getElementById('pci-r-dims');
   if(dw){
     dw.innerHTML='';
     scores.forEach((s,i)=>{
-      const col=s<=2?'#c0392b':s<3.5?'#c87941':'#0E5A64';
-      dw.innerHTML+=`<div style="display:flex;align-items:center;gap:0.65rem;padding:0.5rem 0;border-bottom:1px solid #e8e4de"><div style="font-size:0.78rem;color:#1C1F24;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${DIMS[i]}</div><div style="width:60px;flex-shrink:0"><div style="height:4px;border-radius:2px;background:#e0dbd4;overflow:hidden"><div style="height:100%;border-radius:2px;width:${s/5*100}%;background:${col}"></div></div></div><div style="font-family:'Sora',sans-serif;font-size:0.78rem;font-weight:600;width:22px;text-align:right;color:${col};flex-shrink:0">${s.toFixed(1)}</div></div>`;
+      const col=s<=2?'#c0392b':s<3.5?'#c87941':'#0B3A43';
+      dw.innerHTML+=`<div style="display:flex;align-items:center;gap:0.65rem;padding:0.5rem 0;border-bottom:1px solid #EFF3F3"><div style="font-size:var(--xs);color:#10262C;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${DIMS[i]}</div><div style="width:60px;flex-shrink:0"><div style="height:4px;border-radius:0;background:#C9D5D7;overflow:hidden"><div style="height:100%;border-radius:0;width:${s/5*100}%;background:${col}"></div></div></div><div style="font-family:Archivo,sans-serif;font-size:var(--xs);font-weight:600;width:22px;text-align:right;color:${col};flex-shrink:0">${s.toFixed(1)}</div></div>`;
     });
   }
 
@@ -2008,7 +1929,7 @@ function pciBuildResults(){
         labels:DIMS,
         datasets:[
           {data:[5,5,5,5,5,5,5,5],borderColor:'rgba(0,0,0,0.1)',backgroundColor:'rgba(0,0,0,0.03)',borderWidth:1,pointRadius:0,borderDash:[3,3]},
-          {label:'Score',data:scores,borderColor:'rgba(14,90,100,0.85)',backgroundColor:'rgba(14,90,100,0.12)',borderWidth:2,pointBackgroundColor:'#0E5A64',pointBorderColor:'white',pointBorderWidth:1.5,pointRadius:4,pointHoverRadius:6}
+          {label:'Score',data:scores,borderColor:'rgba(14,90,100,0.85)',backgroundColor:'rgba(14,90,100,0.12)',borderWidth:2,pointBackgroundColor:'#0B3A43',pointBorderColor:'white',pointBorderWidth:1.5,pointRadius:4,pointHoverRadius:6}
         ]
       },
       options:{
@@ -2046,11 +1967,11 @@ function pciBuildResults(){
   const lo1text = DIM_DEEP[lo1.i][level1][lo1framing];
   const lo2text = DIM_DEEP[lo2.i][level2][lo2framing];
 
-  let commentaryHtml = `<p style="color:#1C1F24;margin-bottom:0.75rem">${overallPara[p.label.toLowerCase()]}</p>`;
-  commentaryHtml += `<p style="color:#1C1F24;margin-bottom:0.75rem"><strong style="color:#0E5A64">${DIMS[lo1.i]} (${lo1.s.toFixed(1)}/5).</strong> ${lo1text}</p>`;
-  commentaryHtml += `<p style="color:#1C1F24;margin-bottom:0.75rem"><strong style="color:#0E5A64">${DIMS[lo2.i]} (${lo2.s.toFixed(1)}/5).</strong> ${lo2text}</p>`;
+  let commentaryHtml = `<p style="color:#10262C;margin-bottom:0.75rem">${overallPara[p.label.toLowerCase()]}</p>`;
+  commentaryHtml += `<p style="color:#10262C;margin-bottom:0.75rem"><strong style="color:#0B3A43">${DIMS[lo1.i]} (${lo1.s.toFixed(1)}/5).</strong> ${lo1text}</p>`;
+  commentaryHtml += `<p style="color:#10262C;margin-bottom:0.75rem"><strong style="color:#0B3A43">${DIMS[lo2.i]} (${lo2.s.toFixed(1)}/5).</strong> ${lo2text}</p>`;
   if(hi.s>=4){
-    commentaryHtml += `<p style="color:#1C1F24;margin-bottom:0"><strong style="color:#1e8a4a">${DIMS[hi.i]} (${hi.s.toFixed(1)}/5) is your strongest dimension.</strong> That is a genuine asset — but a capable area alongside a weak one does not average out. The weakest area is what sets the ceiling.`;
+    commentaryHtml += `<p style="color:#10262C;margin-bottom:0"><strong style="color:#1e8a4a">${DIMS[hi.i]} (${hi.s.toFixed(1)}/5) is your strongest dimension.</strong> That is a genuine asset — but a capable area alongside a weak one does not average out. The weakest area is what sets the ceiling.`;
     // Add a third dimension note if it's also weak
     if(lo3.s<=3) commentaryHtml += ` And ${DIMS[lo3.i]} (${lo3.s.toFixed(1)}) deserves attention alongside your top two — three weak dimensions reinforce each other.`;
     commentaryHtml += '</p>';
@@ -2058,14 +1979,14 @@ function pciBuildResults(){
 
   const commEl=document.getElementById('pci-r-commentary');
   if(commEl){
-    commEl.style.cssText='font-size:0.9rem;line-height:1.8;color:#1C1F24';
+    commEl.style.cssText='font-size:var(--xs);line-height:1.8;color:#10262C';
     commEl.innerHTML=commentaryHtml;
   }
 
   // Update commentary container to light style
   const commContainer=commEl?commEl.closest('[style*="rgba(14,90,100,0.07)"]'):null;
   if(commContainer){
-    commContainer.style.cssText='background:#e8f4f5;border:1px solid #bdd9dc;border-top:2px solid #0E5A64;border-radius:0 0 8px 8px;padding:1.5rem 1.75rem;margin-bottom:1.25rem';
+    commContainer.style.cssText='background:#DCE6E7;border:1px solid #DCE6E7;border-top:2px solid #0B3A43;border-radius:0 0 8px 8px;padding:1.5rem 1.75rem;margin-bottom:1.25rem';
   }
 
   // ── PRIORITIES ──
@@ -2074,7 +1995,7 @@ function pciBuildResults(){
     pw.innerHTML='';
     const toShow=sorted.filter(d=>d.s<=3.5).slice(0,4);
     if(!toShow.length){
-      pw.innerHTML='<div style="font-size:0.82rem;color:#4a4e54;padding:0.5rem 0">Strong across all dimensions. Continue reviewing quarterly as complexity grows.</div>';
+      pw.innerHTML='<div style="font-size:var(--xs);color:#50656B;padding:0.5rem 0">Strong across all dimensions. Continue reviewing quarterly as complexity grows.</div>';
     } else {
       toShow.forEach(d=>{
         const crit=d.s<=2.5;
@@ -2086,7 +2007,7 @@ function pciBuildResults(){
         const flagBg=crit?'rgba(192,57,43,0.1)':'rgba(200,121,65,0.1)';
         const flagCol=crit?'#c0392b':'#c87941';
         const flagBdr=crit?'rgba(192,57,43,0.25)':'rgba(200,121,65,0.25)';
-        pw.innerHTML+=`<div style="display:flex;gap:0.85rem;align-items:flex-start;padding:0.85rem 0;border-bottom:1px solid #e8e4de"><div style="font-size:0.6rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0.5rem;border-radius:3px;flex-shrink:0;margin-top:1px;background:${flagBg};color:${flagCol};border:1px solid ${flagBdr};white-space:nowrap">${crit?'Critical':'Watch'}</div><div><div style="font-weight:600;font-size:0.85rem;color:#1C1F24;margin-bottom:0.2rem">${DIMS[d.i]} · ${d.s.toFixed(1)}/5</div><div style="font-size:0.8rem;color:#4a4e54;line-height:1.55">${shortNote}</div></div></div>`;
+        pw.innerHTML+=`<div style="display:flex;gap:0.85rem;align-items:flex-start;padding:0.85rem 0;border-bottom:1px solid #EFF3F3"><div style="font-size:var(--xs);font-weight:600;padding:0.2rem 0.5rem;border-radius:0;flex-shrink:0;margin-top:1px;background:${flagBg};color:${flagCol};border:1px solid ${flagBdr};white-space:nowrap">${crit?'Critical':'Watch'}</div><div><div style="font-weight:600;font-size:var(--xs);color:#10262C;margin-bottom:0.2rem">${DIMS[d.i]} · ${d.s.toFixed(1)}/5</div><div style="font-size:var(--xs);color:#50656B;line-height:1.55">${shortNote}</div></div></div>`;
       });
     }
   }
@@ -2095,7 +2016,7 @@ function pciBuildResults(){
   const prioTitle=document.querySelector('#pci-results .r-priorities-title, #pci-r-priorities');
   const prioTitleEl=document.getElementById('pci-r-priorities');
   if(prioTitleEl && prioTitleEl.previousElementSibling){
-    prioTitleEl.previousElementSibling.style.color='#1C1F24';
+    prioTitleEl.previousElementSibling.style.color='#10262C';
   }
 
   // Update CTA container

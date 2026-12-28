@@ -3,24 +3,14 @@ Usage: python3 tools/build_meta.py <site dir>"""
 import re, os, sys, glob, html
 os.chdir(sys.argv[1])
 SITE = 'https://www.corbelle.ai'
-A = re.search(r'src="([^"]*)bren-headshot\.jpg"', open('strategy-leadership.html').read()).group(1)  # 'assets/' or 'assets/'
+A = 'assets/'
 OG_IMG = SITE + '/assets/og-corbelle.jpg'
 
 DESC = {
  'index.html': 'Corbelle helps UK owner-led businesses find the hours lost to manual work and give them back. Fixed price, people first, no new system you don\'t need.',
- 'services.html': 'What Corbelle does: time and process audits, automation and AI, joined-up systems, change management, strategy and fractional leadership, and AI adoption.',
- 'time-process-audit.html': 'Find out where your team\'s hours go and what each manual step costs, before you spend a penny on software. A fixed-price time and process audit.',
- 'automation-ai.html': 'Kill the copy-paste. Corbelle automates repetitive jobs using tools you already pay for, and uses AI only where it genuinely saves time.',
- 'joined-up-systems.html': 'Stop re-keying the same data into three places. Corbelle connects the systems you already have so information lives once.',
- 'change-management.html': 'New ways of working only stick if people own them. Change management that brings your team with you and is still working six months on.',
- 'strategy-leadership.html': 'Senior direction without the full-time hire: independent assessments, roadmaps, partner selection and a fractional technology and operations lead.',
  'ai-adoption.html': 'Practical AI for owner-led businesses. Fix the process first, then use AI where it saves time, with simple rules your team understands.',
- 'experience.html': 'Twenty years inside Big 4, banking, private equity and media, and Corbelle clients from multi-country groups to trade businesses.',
- 'case-studies.html': 'Real Corbelle client work: what was broken, what we changed, and what it\'s worth now.',
  'about.html': 'Corbelle is a London-based business optimisation practice founded by Brendan Ellis, ACCA Fellow and former Head of Data.',
- 'partners.html': 'Corbelle stays deliberately small and brings in trusted specialists for cyber security, data engineering, branding and software builds, under one plan.',
  'enquiry-sent.html': 'Thanks for getting in touch with Corbelle. You will hear back within one working day.',
- 'tools.html': 'Free and paid Corbelle tools: the cost of busywork calculator, AI Use Case Gameplan, AI Cost Validator and more.',
 }
 
 for f in sorted(glob.glob('*.html')):

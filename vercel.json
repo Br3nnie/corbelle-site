@@ -7,28 +7,28 @@
     },
     {
       "source": "/usecasevalidator.html",
-      "destination": "/usecasegameplan",
-      "permanent": true
+      "destination": "/tools",
+      "permanent": false
     },
     {
       "source": "/million-pound-plan",
-      "destination": "/mpp",
-      "permanent": true
+      "destination": "/tools",
+      "permanent": false
     },
     {
       "source": "/million-pound-plan/",
-      "destination": "/mpp",
-      "permanent": true
+      "destination": "/tools",
+      "permanent": false
     },
     {
       "source": "/usecasevalidator",
-      "destination": "/usecasegameplan",
-      "permanent": true
+      "destination": "/tools",
+      "permanent": false
     },
     {
       "source": "/usecasevalidator/:path*",
-      "destination": "/usecasegameplan",
-      "permanent": true
+      "destination": "/tools",
+      "permanent": false
     },
     {
       "source": "/contact",
@@ -42,77 +42,77 @@
     },
     {
       "source": "/method",
-      "destination": "/services.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/method.html",
-      "destination": "/services.html",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/testimonials",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/testimonials/",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/testimonials.html",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/case-studies/corporate-finance-group",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/case-studies/corporate-finance-group/",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/case-studies/ai-transformation-private-equity",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/case-studies/ai-transformation-private-equity/",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/casesudy",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/casesudy/",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/casesudy.html",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/casestudy",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/case-study",
-      "destination": "/case-studies.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/founder-track-record.html",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "source": "/services",
-      "destination": "/services.html",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -132,12 +132,12 @@
     },
     {
       "source": "/experience",
-      "destination": "/experience.html",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
       "source": "/partners",
-      "destination": "/partners.html",
+      "destination": "/about.html",
       "permanent": true
     },
     {
@@ -157,53 +157,226 @@
     },
     {
       "source": "/problemdiagnostic/evidence",
-      "destination": "/problemdiagnostic",
+      "destination": "/tools",
       "permanent": false
     },
     {
       "source": "/problemdiagnostic/evidence/",
-      "destination": "/problemdiagnostic",
+      "destination": "/tools",
       "permanent": false
     },
     {
       "source": "/transcript-reveals.html",
-      "destination": "/problemdiagnostic",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/services.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/time-process-audit.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/time-process-audit",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automation-ai.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automation-ai",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/joined-up-systems.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/joined-up-systems",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/change-management.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/change-management",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/strategy-leadership.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/strategy-leadership",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies.html",
+      "destination": "/proof.html",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/proof.html",
+      "permanent": true
+    },
+    {
+      "source": "/experience.html",
+      "destination": "/proof.html",
+      "permanent": true
+    },
+    {
+      "source": "/partners.html",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/process-pain-check.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/process-pain-check",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/real-problem-diagnostic.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/real-problem-diagnostic",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/usecasegameplan.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/usecasegameplan",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/clarity-engine.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/clarity-engine",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/ai-suite-upgrade.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/ai-suite-upgrade",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/privateinvite.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/privateinvite",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/million-pound-plan.html",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/problemdiagnostic",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/problemdiagnostic/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/mpp",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/mpp/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/check",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/check/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/privateinvite/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/usecasegameplan/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/aiupgrade",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/aiupgrade/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/ai-suite/upgrade",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/ai-suite/upgrade/",
+      "destination": "/tools",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/",
+      "destination": "/proof.html",
       "permanent": false
     }
   ],
   "rewrites": [
-    {
-      "source": "/problemdiagnostic",
-      "destination": "/real-problem-diagnostic.html"
-    },
-    {
-      "source": "/problemdiagnostic/",
-      "destination": "/real-problem-diagnostic.html"
-    },
-    {
-      "source": "/mpp",
-      "destination": "/million-pound-plan.html"
-    },
-    {
-      "source": "/mpp/",
-      "destination": "/million-pound-plan.html"
-    },
-    {
-      "source": "/check",
-      "destination": "/process-pain-check.html"
-    },
-    {
-      "source": "/check/",
-      "destination": "/process-pain-check.html"
-    },
-    {
-      "source": "/privateinvite",
-      "destination": "/privateinvite.html"
-    },
-    {
-      "source": "/privateinvite/",
-      "destination": "/privateinvite.html"
-    },
     {
       "source": "/aicost",
       "destination": "/aicost.html"
@@ -237,48 +410,12 @@
       "destination": "/thankyou/index.html"
     },
     {
-      "source": "/clarity-engine",
-      "destination": "/clarity-engine.html"
-    },
-    {
-      "source": "/usecasegameplan",
-      "destination": "/usecasegameplan.html"
-    },
-    {
-      "source": "/usecasegameplan/",
-      "destination": "/usecasegameplan.html"
-    },
-    {
-      "source": "/aiupgrade",
-      "destination": "/ai-suite-upgrade.html"
-    },
-    {
-      "source": "/aiupgrade/",
-      "destination": "/ai-suite-upgrade.html"
-    },
-    {
-      "source": "/ai-suite/upgrade",
-      "destination": "/ai-suite-upgrade.html"
-    },
-    {
-      "source": "/ai-suite/upgrade/",
-      "destination": "/ai-suite-upgrade.html"
-    },
-    {
       "source": "/magneticleadership",
       "destination": "/magneticleadership.html"
     },
     {
       "source": "/magneticleadership/:path*",
       "destination": "/magneticleadership.html"
-    },
-    {
-      "source": "/case-studies",
-      "destination": "/case-studies.html"
-    },
-    {
-      "source": "/case-studies/",
-      "destination": "/case-studies.html"
     }
   ],
   "headers": [

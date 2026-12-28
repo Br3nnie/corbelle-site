@@ -54,7 +54,7 @@ for f, value in NOINDEX.items():
 
 # Every HTML file must be classified, so nothing new slips through unseen.
 import glob
-known = set(REDESIGN) | set(LEGACY) | set(NOINDEX) | {'usecasevalidator.html'}  # redirected to /usecasegameplan
+known = set(REDESIGN) | set(LEGACY) | set(NOINDEX)
 unknown = sorted(set(glob.glob('*.html') + glob.glob('*/index.html')) - known)
 if unknown:
     sys.exit('Unclassified pages, add them to build_seo.py: ' + ', '.join(unknown))
