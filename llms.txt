@@ -1,6 +1,6 @@
 # Corbelle
 
-> Corbelle is a data and technology consultancy founded by Brendan Ellis (ACCA Fellow, former Head of Data). It helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back. The problem comes first, then the numbers, then the technology. Work is for a fixed fee, agreed before it starts.
+> Corbelle is a data and technology consultancy founded by Brendan Ellis (ACCA Fellow, former Head of Data). It helps owner-run and partner-run firms with 50 to 300 people make good technology decisions. The problem comes first, then the numbers, then the technology. Work is for a fixed fee, agreed before it starts.
 
 Key facts:
 - Who it is for: owners and partners of firms with 50 to 300 people and no CTO or senior data leader.
@@ -16,10 +16,10 @@ Key facts:
 - [Joined-Up Systems: connect the tools you have](https://www.corbelle.ai/joined-up-systems.html): Stop re-keying the same data into three places. Corbelle connects the systems you already have so information lives once.
 - [Change Management for growing businesses](https://www.corbelle.ai/change-management.html): New ways of working only stick if people own them. Change management that brings your team with you and is still working six months on.
 - [Strategy & Fractional Leadership](https://www.corbelle.ai/strategy-leadership.html): Senior direction without the full-time hire: independent assessments, roadmaps, partner selection and a fractional technology and operations lead.
-- [AI adoption and executive AI training | Corbelle](https://www.corbelle.ai/ai-adoption.html): AI training for executives, and practical help getting everyone else to use it. Fix the process, pick the uses that pay, train people more than once.
+- [AI implementation and executive training | Corbelle](https://www.corbelle.ai/ai-adoption.html): AI training for executives, and practical help getting everyone else to use it. Fix the process, pick the uses that pay, train people more than once.
 
 ## About
-- [About Brendan Ellis and Corbelle](https://www.corbelle.ai/about.html): Brendan Ellis is an accountant who ended up running data. EY, Deloitte, then Head of Data at Shawbrook Bank and Pantheon. Now founder of Corbelle.
+- [About Brendan Ellis and Corbelle](https://www.corbelle.ai/about.html): Brendan Ellis is an accountant who led data teams. EY, Deloitte and NBCUniversal, then Head of Data at Shawbrook Bank and Pantheon Ventures. Now founder of Corbelle.
 - [Proof: what changed for our clients | Corbelle](https://www.corbelle.ai/proof.html): Four real jobs. What was wrong, what we did and what changed, from choosing one IT partner to cutting three hours a day to 30 minutes.
 - [Contact Corbelle](https://www.corbelle.ai/contact.html): Tell us the problem in one sentence, or book a 30-minute call. You’ll hear back within one working day.
 - [Experience and track record](https://www.corbelle.ai/experience.html): Twenty years inside Big 4, banking, private equity and media, and Corbelle clients from multi-country groups to trade businesses.

@@ -10,7 +10,6 @@ if (motion) {
   motion.hidden = false;
   motion.addEventListener('click', () => {
     const held = motion.closest('.hero').classList.toggle('hold');
-    document.querySelector('.mq').classList.toggle('hold', held);
     motion.textContent = held ? 'Play motion' : 'Pause motion';
   });
 }

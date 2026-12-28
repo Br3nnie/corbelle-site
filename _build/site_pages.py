@@ -4,7 +4,7 @@ Add every new page here; build_seo.py fails if a page is missing."""
 # file: (canonical path, title, description or None to keep the page's own)
 # Redesign pages: build_meta.py manages description + canonical; only the title is set here.
 REDESIGN = {
- 'index.html':               ('/', 'Corbelle: technology decisions that pay back'),
+ 'index.html':               ('/', 'Corbelle: good technology decisions for owners and partners'),
  'proof.html':               ('/proof.html', 'Proof: what changed for our clients | Corbelle'),
  'contact.html':             ('/contact.html', 'Contact Corbelle'),
  'services.html':            ('/services.html', 'What we do: process, automation and AI — Corbelle'),
@@ -13,7 +13,7 @@ REDESIGN = {
  'joined-up-systems.html':   ('/joined-up-systems.html', 'Joined-Up Systems: connect the tools you have — Corbelle'),
  'change-management.html':   ('/change-management.html', 'Change Management for growing businesses — Corbelle'),
  'strategy-leadership.html': ('/strategy-leadership.html', 'Strategy & Fractional Leadership — Corbelle'),
- 'ai-adoption.html':         ('/ai-adoption.html', 'AI adoption and executive AI training | Corbelle'),
+ 'ai-adoption.html':         ('/ai-adoption.html', 'AI implementation and executive training | Corbelle'),
  'experience.html':          ('/experience.html', 'Experience and track record — Corbelle'),
  'case-studies.html':        ('/case-studies.html', 'Case studies: process and AI results — Corbelle'),
  'about.html':               ('/about.html', 'About Brendan Ellis and Corbelle'),

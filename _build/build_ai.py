@@ -48,7 +48,7 @@ ORG_NODE = {
  'name': 'Corbelle', 'legalName': 'Corbelle Limited', 'url': SITE + '/',
  'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/favicon.svg'},
  'image': SITE + '/assets/og-corbelle.jpg',
- 'description': 'Corbelle is a data and technology consultancy that helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back.',
+ 'description': 'Corbelle is a data and technology consultancy that helps owner-run and partner-run firms with 50 to 300 people make good technology decisions.',
  'email': 'hello@corbelle.ai',
  'address': {'@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'},
  'areaServed': {'@type': 'Country', 'name': 'United Kingdom'},
@@ -107,7 +107,7 @@ def graph_for(f, path, s):
         nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'mainEntity': qa, 'isPartOf': {'@id': url + '#webpage'}})
     return {'@context': 'https://schema.org', '@graph': nodes}
 
-AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media. Brendan helps owners and partners make technology decisions that pay back.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
+AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media. Brendan helps owners and partners make good technology decisions.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
 
 pages = {**{f: v[0] for f, v in REDESIGN.items()}, **{f: v[0] for f, v in LEGACY.items()}}
 done = []
@@ -132,7 +132,7 @@ link = lambda f, path: f'- [{name_of(f)}]({SITE}{path}): {desc_of(f)}'
 ARTICLES = [f for f in REDESIGN if f in SECTION and SECTION[f][0] == 'Articles']
 lines = ['# Corbelle', '',
  '> Corbelle is a data and technology consultancy founded by Brendan Ellis (ACCA Fellow, former Head of Data). '
- 'It helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back. '
+ 'It helps owner-run and partner-run firms with 50 to 300 people make good technology decisions. '
  'The problem comes first, then the numbers, then the technology. Work is for a fixed fee, agreed before it starts.', '',
  'Key facts:',
  '- Who it is for: owners and partners of firms with 50 to 300 people and no CTO or senior data leader.',
