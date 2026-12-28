@@ -2,7 +2,7 @@
 Usage: python3 tools/build_extra_pages.py <redesign dir>; then run tools/build_nav.py."""
 import re, os, sys
 os.chdir(sys.argv[1])
-about = open('about.html').read()
+about = open('_build/_page_shell.html').read()  # old header and footer, kept for articles and service pages
 HEAD = about[:about.index('<nav>')]
 FOOT = about[about.index('<footer>'):]
 BOOK = 'https://cal.com/brennie/30min'

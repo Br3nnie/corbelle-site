@@ -3,7 +3,7 @@ Usage: python3 tools/build_service_pages.py <redesign dir>
 Then run tools/build_nav.py to insert the header nav."""
 import re, os, sys
 os.chdir(sys.argv[1])
-about = open('about.html').read()
+about = open('_build/_page_shell.html').read()  # old header and footer, kept for articles and service pages
 HEAD = about[:about.index('<nav>')]
 FOOT = about[about.index('<footer>'):]
 

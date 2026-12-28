@@ -20,7 +20,9 @@ Key facts:
 - [Practical AI Adoption for owner-led businesses](https://www.corbelle.ai/ai-adoption.html): Practical AI for owner-led businesses. Fix the process first, then use AI where it saves time, with simple rules your team understands.
 
 ## About
-- [Our story: about Corbelle and Brendan Ellis](https://www.corbelle.ai/about.html): Corbelle is a London-based business optimisation practice founded by Brendan Ellis, ACCA Fellow and former Head of Data.
+- [About Brendan Ellis and Corbelle](https://www.corbelle.ai/about.html): Brendan Ellis is an accountant who ended up running data. EY, Deloitte, then Head of Data at Shawbrook Bank and Pantheon. Now founder of Corbelle.
+- [Proof: what changed for our clients | Corbelle](https://www.corbelle.ai/proof.html): Four real jobs. What was wrong, what we did and what changed, from choosing one IT partner to cutting three hours a day to 30 minutes.
+- [Contact Corbelle](https://www.corbelle.ai/contact.html): Tell us the problem in one sentence, or book a 30-minute call. You’ll hear back within one working day.
 - [Experience and track record](https://www.corbelle.ai/experience.html): Twenty years inside Big 4, banking, private equity and media, and Corbelle clients from multi-country groups to trade businesses.
 - [Case studies: process and AI results](https://www.corbelle.ai/case-studies.html): Real Corbelle client work: what was broken, what we changed, and what it's worth now.
 - [Specialist partners](https://www.corbelle.ai/partners.html): Corbelle stays deliberately small and brings in trusted specialists for cyber security, data engineering, branding and software builds, under one plan.

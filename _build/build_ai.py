@@ -144,7 +144,7 @@ lines = ['# Corbelle', '',
  '- Specialist partners (cyber security, data engineering, branding, software builds) are brought in under one plan. '
  'Where a partner or vendor pays Corbelle a revenue share, Corbelle says so up front.', '',
  '## Services', link('services.html', '/services.html')] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
- '', '## About', link('about.html', '/about.html'), link('experience.html', '/experience.html'),
+ '', '## About', link('about.html', '/about.html'), link('proof.html', '/proof.html'), link('contact.html', '/contact.html'), link('experience.html', '/experience.html'),
  link('case-studies.html', '/case-studies.html'), link('partners.html', '/partners.html'),
  '', '## Insights'] + [link(f, REDESIGN[f][0]) for f in ARTICLES] + [
  '', '## Tools', link('tools.html', '/tools.html')] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] == 'Tools'] + [

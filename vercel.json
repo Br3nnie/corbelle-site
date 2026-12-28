@@ -32,12 +32,12 @@
     },
     {
       "source": "/contact",
-      "destination": "/#contact",
+      "destination": "/contact.html",
       "permanent": true
     },
     {
-      "source": "/contact.html",
-      "destination": "/#contact",
+      "source": "/proof",
+      "destination": "/proof.html",
       "permanent": true
     },
     {
