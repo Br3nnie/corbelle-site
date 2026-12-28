@@ -54,6 +54,4 @@ NOINDEX = {
  'thankyou/index.html': 'noindex',
  'ai-suite-upgrade.html': 'noindex,nofollow',
  'privateinvite.html': 'noindex,nofollow',
- 'prospective-client-events.html': 'noindex,nofollow',
- 'transcript-reveals.html': 'noindex,nofollow',
 }
