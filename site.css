@@ -99,7 +99,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}@media (prefers-reduce
 
 /* Type scale. Five sizes for the whole site. Use these, never a one-off font-size.
    xl page title and headline numbers, l section headings, m lead-ins and subheadings, s reading text and buttons, xs menu, labels and small print */
-:root{--xl:clamp(44px,5vw,72px);--l:clamp(32px,2.95vw,42px);--m:clamp(21px,1.9vw,25px);--s:18px;--xs:15px}
+:root{--xl:clamp(44px,5vw,72px);--l:clamp(32px,2.95vw,42px);--m:clamp(19px,1.65vw,22px);--s:17px;--xs:14px}
 .E{font-size:var(--s)}
 .E h1,.E .huge,.fct dd{font-size:var(--xl);line-height:.94}
 .E h2,.E .wc h3,.E .now,.E .wk h3{font-size:var(--l);line-height:1}
