@@ -161,3 +161,4 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 .abt h2{word-spacing:.08em}
 .abh h1 em{white-space:nowrap}
 .E .fnd h2 em{color:#DF2540}
+@media (max-width:389px){:root{--xl:11.2vw}}
