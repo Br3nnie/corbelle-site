@@ -160,7 +160,6 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 @media (max-width:860px){.ft{flex-direction:column;align-items:flex-start;gap:14px;padding:32px 0 18px}.ft img{width:108px}footer nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px;width:100%}.aib .w{padding-top:64px;padding-bottom:64px}.case+.end .sh{height:400px}}
 .abt h2{word-spacing:.08em}
 .abh h1 em{white-space:nowrap}
-.E .fnd h2 em{color:#DF2540}
 @media (max-width:389px){:root{--xl:11.2vw}}
 .faq details{border-top:1px solid #B9C8CB}.faq details:last-child{border-bottom:1px solid #B9C8CB}
 .faq summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;padding:16px 0;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.E .faq summary h3{margin:0;line-height:1.3}.faq summary:hover{color:#DF2540}
