@@ -7,7 +7,7 @@ REDESIGN = {
  'index.html':               ('/', 'Corbelle: good technology decisions for owners and partners'),
  'proof.html':               ('/proof.html', 'Proof: what changed for our clients | Corbelle'),
  'contact.html':             ('/contact.html', 'Contact Corbelle'),
- 'ai-adoption.html':         ('/ai-adoption.html', 'AI activation, executive training and adoption | Corbelle'),
+ 'ai-adoption.html':         ('/ai-adoption.html', 'AI Activation, Executive Training and Adoption | Corbelle'),
  'about.html':               ('/about.html', 'About Brendan Ellis and Corbelle'),
  'insights.html':            ('/insights.html', 'Articles on technology, process and AI | Corbelle'),
  'tools.html':               ('/tools.html', 'Tools: put a number on it | Corbelle'),

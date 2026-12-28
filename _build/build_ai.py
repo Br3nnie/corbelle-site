@@ -20,7 +20,7 @@ COMPANIES_HOUSE = 'https://find-and-update.company-information.service.gov.uk/co
 SPEAKING = 'https://speaking.brendanellis.com/'
 
 SERVICES = {  # file: service type
- 'ai-adoption.html': 'AI activation, executive training and adoption',
+ 'ai-adoption.html': 'AI Activation, Executive Training and Adoption',
 }
 SECTION = {  # breadcrumb parent for pages below the top level
  **{f: ('Articles', '/insights.html') for f in ['five-manual-jobs.html', 'tuesday-strategy.html', 'busy-is-a-symptom.html', 'chatgpt-padded-quote.html', 'who-sees-the-ai-bill.html']},
