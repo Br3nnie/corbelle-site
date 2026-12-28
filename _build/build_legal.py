@@ -97,7 +97,7 @@ terms = f'''
 <p>Our calculators and tools give estimates based on the figures you enter and the assumptions shown. Use them as a starting point for a conversation, not as the basis for a financial decision on their own.</p>
 
 <h2>Recommendations and partners</h2>
-<p>We sometimes recommend software, suppliers or specialist partners. Some of them pay us a revenue share. Where they do, we'll tell you before you decide. Any contract you sign with a third party is between you and them.</p>
+<p>We sometimes recommend software, suppliers or specialist partners. Any contract you sign with a third party is between you and them.</p>
 
 <h2>Links to other sites</h2>
 <p>We link to other websites, including our booking and newsletter providers. We're not responsible for their content or how they handle your data. Please read their own terms and privacy policies.</p>
