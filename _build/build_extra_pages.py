@@ -135,7 +135,8 @@ ai = f'''<header class="page-hero svc-hero" style="padding-bottom:88px">
 </section>
 
 ''' + closing('Ready to talk about AI?', "Thirty minutes. An honest read on where AI could genuinely help your business, and what needs to be in place first.")
-write('ai-adoption.html', 'AI Adoption — Corbelle', ai)
+# ai-adoption.html now uses the new design and is edited directly.
+# write('ai-adoption.html', 'AI Adoption — Corbelle', ai)
 
 # ---------------- EXPERIENCE ----------------
 xp = f'''<header class="page-hero" style="padding-bottom:80px">

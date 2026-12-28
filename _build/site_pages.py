@@ -13,7 +13,7 @@ REDESIGN = {
  'joined-up-systems.html':   ('/joined-up-systems.html', 'Joined-Up Systems: connect the tools you have — Corbelle'),
  'change-management.html':   ('/change-management.html', 'Change Management for growing businesses — Corbelle'),
  'strategy-leadership.html': ('/strategy-leadership.html', 'Strategy & Fractional Leadership — Corbelle'),
- 'ai-adoption.html':         ('/ai-adoption.html', 'Practical AI Adoption for owner-led businesses — Corbelle'),
+ 'ai-adoption.html':         ('/ai-adoption.html', 'AI adoption and executive AI training | Corbelle'),
  'experience.html':          ('/experience.html', 'Experience and track record — Corbelle'),
  'case-studies.html':        ('/case-studies.html', 'Case studies: process and AI results — Corbelle'),
  'about.html':               ('/about.html', 'About Brendan Ellis and Corbelle'),

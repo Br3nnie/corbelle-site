@@ -16,7 +16,7 @@ Key facts:
 - [Joined-Up Systems: connect the tools you have](https://www.corbelle.ai/joined-up-systems.html): Stop re-keying the same data into three places. Corbelle connects the systems you already have so information lives once.
 - [Change Management for growing businesses](https://www.corbelle.ai/change-management.html): New ways of working only stick if people own them. Change management that brings your team with you and is still working six months on.
 - [Strategy & Fractional Leadership](https://www.corbelle.ai/strategy-leadership.html): Senior direction without the full-time hire: independent assessments, roadmaps, partner selection and a fractional technology and operations lead.
-- [Practical AI Adoption for owner-led businesses](https://www.corbelle.ai/ai-adoption.html): Practical AI for owner-led businesses. Fix the process first, then use AI where it saves time, with simple rules your team understands.
+- [AI adoption and executive AI training | Corbelle](https://www.corbelle.ai/ai-adoption.html): AI training for executives, and practical help getting everyone else to use it. Fix the process, pick the uses that pay, train people more than once.
 
 ## About
 - [About Brendan Ellis and Corbelle](https://www.corbelle.ai/about.html): Brendan Ellis is an accountant who ended up running data. EY, Deloitte, then Head of Data at Shawbrook Bank and Pantheon. Now founder of Corbelle.

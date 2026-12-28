@@ -86,6 +86,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}@media (prefers-reduce
 }
 @media (max-width:380px){.nv{padding-left:16px}.nv img{width:88px}.nv .nb{padding:0 16px}}
 
+/* AI adoption and training */
+.one.ai{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.one.ai .pb{order:1}.one.ai .pa{object-position:80% 30%}.one.ai h2{padding-left:clamp(28px,4vw,56px)}.one.ai .tx{padding:72px clamp(32px,5vw,72px) 72px max(clamp(20px,5vw,72px),calc(50vw - 648px))}
+.E .abh .tb{object-position:88% 30%}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px clamp(40px,7vw,110px);padding-top:96px;padding-bottom:96px}.duo .tl{margin-top:8px}
+.rule{background:#DF2540;color:#fff;padding:84px 0}.E .rule h2{font-size:clamp(46px,6.4vw,94px);line-height:.92;max-width:8.6em}.rule .ld{max-width:34em}.bars{display:grid;grid-template-columns:1fr 3fr;gap:clamp(16px,3vw,40px);margin:48px 0 36px;font-weight:600}.bars>div{display:grid;gap:12px 6px}.bars .p3x{grid-template-columns:repeat(3,1fr)}.bars i{height:clamp(70px,11vw,150px);background:#fff}.bars>div:first-child i{background:none;border:3px solid #fff}.bars span{grid-column:1/-1}
+.wk{padding-top:96px;padding-bottom:96px}.wk ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}.wk li{border-top:5px solid #DF2540;padding-top:22px}.E .wk h3{margin:0 0 10px;font-size:clamp(38px,4vw,58px);line-height:1;font-stretch:75%;font-weight:800;text-transform:uppercase}
+.fit .n:first-child{padding-left:max(clamp(20px,5vw,72px),calc(50vw - 648px))}.fit .n+.y{padding-left:clamp(32px,5vw,72px)}
+@media (max-width:860px){.one.ai,.duo,.wk ul{grid-template-columns:minmax(0,1fr)}.one.ai .pb{order:0}.one.ai h2{padding-left:20px}.one.ai .tx{padding:44px 20px 60px}.duo,.wk{padding-top:64px;padding-bottom:64px}.rule{padding:64px 0}.E .rule h2{font-size:12.4vw}.fit .n:first-child,.fit .n+.y{padding-left:20px}}
+@media (min-width:861px) and (max-width:1000px){.nv nav{gap:18px}}
+
 /* Articles, article list and legal pages */
 .E .page-hero{background:#0B3A43;color:#fff;padding:132px 0 56px}.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(20px,5vw,72px)}
 .E .page-hero h1{font-size:clamp(38px,5.2vw,76px);max-width:15em}.crumbs{font-size:16px;font-weight:600}.E .crumbs{margin-bottom:16px}.crumbs a{color:#fff;text-underline-offset:5px;display:inline-block;padding:9px 0}.crumbs a:hover{color:#5FD0D3}
