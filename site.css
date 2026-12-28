@@ -148,7 +148,7 @@ html{scroll-padding-top:64px}.nv .w{height:64px;gap:10px}.nv .lg{margin-right:au
 @media (min-width:861px){.end h2{max-width:62%}
 .intro{grid-template-columns:minmax(0,1fr) minmax(0,1.68fr);gap:clamp(40px,4.4vw,72px)}.fnd{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(40px,5vw,80px)}.fnd.abt{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
 .case{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr)}.case.fl{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}.cth form{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
-.abh h1{white-space:nowrap;position:relative;z-index:2}.abh{position:relative}.abh:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,38,45,.94) 22%,rgba(7,38,45,.62) 46%,rgba(7,38,45,0) 72%)}.abh .tx{position:relative;z-index:1}
+.abh{height:620px;min-height:0}.abh .tx{justify-content:center;padding-top:76px;padding-bottom:0}.abh>img{height:544px;object-position:30% 0}
 .film:after{background:linear-gradient(90deg,rgba(7,38,45,.93) 0,rgba(7,38,45,.72) 38%,rgba(7,38,45,.12) 72%),linear-gradient(0deg,rgba(7,38,45,.92) 20%,rgba(7,38,45,.55) 48%,rgba(7,38,45,0) 72%)}}
 .E button{font-family:inherit}
 .aib{background:#0B3A43;color:#fff}.aib .w{padding-top:88px;padding-bottom:88px}.E .aib .prm ul{margin-top:40px}.aib .ln{margin-top:32px}
@@ -158,3 +158,4 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 .fl2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;border-top:1px solid rgba(255,255,255,.2);padding:10px 0 16px;color:#C9D5D7}.fl2 a{color:#C9D5D7;text-decoration:none;display:inline-block;padding:8px 0;margin-right:28px}.fl2 a:last-child{margin-right:0}.fl2 span{padding:8px 0}.fl2 span+span{padding:0}
 @media (max-width:860px){.ft{flex-direction:column;align-items:flex-start;gap:14px;padding:32px 0 18px}.ft img{width:108px}footer nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px;width:100%}.aib .w{padding-top:64px;padding-bottom:64px}.case+.end .sh{height:400px}}
 .abt h2{word-spacing:.08em}
+.abh h1 em{white-space:nowrap}
