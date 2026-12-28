@@ -154,6 +154,21 @@
       "source": "/cookies",
       "destination": "/cookies.html",
       "permanent": true
+    },
+    {
+      "source": "/problemdiagnostic/evidence",
+      "destination": "/problemdiagnostic",
+      "permanent": false
+    },
+    {
+      "source": "/problemdiagnostic/evidence/",
+      "destination": "/problemdiagnostic",
+      "permanent": false
+    },
+    {
+      "source": "/transcript-reveals.html",
+      "destination": "/problemdiagnostic",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -164,14 +179,6 @@
     {
       "source": "/problemdiagnostic/",
       "destination": "/real-problem-diagnostic.html"
-    },
-    {
-      "source": "/problemdiagnostic/evidence",
-      "destination": "/transcript-reveals.html"
-    },
-    {
-      "source": "/problemdiagnostic/evidence/",
-      "destination": "/transcript-reveals.html"
     },
     {
       "source": "/mpp",
