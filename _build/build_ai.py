@@ -60,10 +60,9 @@ PERSON_NODE = {
 WEBSITE_NODE = {'@type': 'WebSite', '@id': WEBSITE, 'url': SITE + '/', 'name': 'Corbelle', 'publisher': {'@id': ORG}, 'inLanguage': 'en-GB'}
 
 def faq(s):
-    m = re.search(r'<div class="faq">(.*?)</div>', s, re.S)
-    if not m: return None
-    qa = re.findall(r'<summary>(.*?)</summary>\s*(.*?)</details>', m.group(1), re.S)
-    return [{'@type': 'Question', 'name': text(q), 'acceptedAnswer': {'@type': 'Answer', 'text': text(a)}} for q, a in qa] or None
+    strip = lambda x: re.sub(r'<[^>]+>', '', x).strip()
+    return [{'@type': 'Question', 'name': strip(q), 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}}
+            for q, a in re.findall(r'<details><summary><h3>(.*?)</h3>.*?</summary>(.*?)</details>', s, re.S)]
 
 def graph_for(f, path, s):
     url = SITE + path
