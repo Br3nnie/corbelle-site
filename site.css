@@ -153,8 +153,8 @@ html{scroll-padding-top:64px}.nv .w{height:64px;gap:10px}.nv .lg{margin-right:au
 .E button{font-family:inherit}
 .aib{background:#0B3A43;color:#fff}.aib .w{padding-top:88px;padding-bottom:88px}.E .aib .prm ul{margin-top:40px}.aib .ln{margin-top:32px}
 .case+.end .sh{height:100%}
-footer{background:#10262C;color:#fff;position:relative;z-index:1}.ft{display:flex;align-items:center;justify-content:space-between;gap:48px;padding:72px 0 64px}.ft img{width:260px;height:auto;display:block}
-footer nav{display:flex;gap:clamp(28px,3.2vw,48px)}footer nav a{color:#fff;text-decoration:none;font-size:var(--m);font-weight:600;padding:10px 0}footer nav a:hover,.fl2 a:hover{color:#5FD0D3}
-.fl2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;border-top:1px solid rgba(255,255,255,.2);padding:22px 0 28px;color:#C9D5D7}.fl2 a{color:#C9D5D7;text-decoration:none;display:inline-block;padding:8px 0;margin-right:28px}.fl2 a:last-child{margin-right:0}.fl2 span{padding:8px 0}.fl2 span+span{padding:0}
-@media (max-width:860px){.ft{flex-direction:column;align-items:flex-start;gap:32px;padding:56px 0 40px}.ft img{width:200px}footer nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px;width:100%}footer nav a{font-size:var(--s)}.aib .w{padding-top:64px;padding-bottom:64px}.case+.end .sh{height:400px}}
+footer{background:#10262C;color:#fff;position:relative;z-index:1}.ft{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:32px 0 26px}.ft img{width:126px;height:auto;display:block}
+footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;font-size:var(--xs);font-weight:600;padding:10px 0}footer nav a:hover,.fl2 a:hover{color:#5FD0D3}
+.fl2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;border-top:1px solid rgba(255,255,255,.2);padding:10px 0 16px;color:#C9D5D7}.fl2 a{color:#C9D5D7;text-decoration:none;display:inline-block;padding:8px 0;margin-right:28px}.fl2 a:last-child{margin-right:0}.fl2 span{padding:8px 0}.fl2 span+span{padding:0}
+@media (max-width:860px){.ft{flex-direction:column;align-items:flex-start;gap:14px;padding:32px 0 18px}.ft img{width:108px}footer nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px;width:100%}.aib .w{padding-top:64px;padding-bottom:64px}.case+.end .sh{height:400px}}
 .abt h2{word-spacing:.08em}
