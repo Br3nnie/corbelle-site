@@ -7,7 +7,7 @@ Key facts:
 - First step: a 30-minute call, https://cal.com/brennie/30min
 - Contact: hello@corbelle.ai
 - Company: Corbelle Limited, registered in England and Wales, company number 08106968.
-- Specialist partners (cyber security, data engineering, branding, software builds) are brought in under one plan. Where a partner or vendor pays Corbelle a revenue share, Corbelle says so up front.
+- Specialist partners (cyber security, branding, software builds) are brought in under one plan. Where a partner or vendor pays Corbelle a revenue share, Corbelle says so up front.
 
 ## Services
 - [What we do: process, automation and AI](https://www.corbelle.ai/services.html): What Corbelle does: time and process audits, automation and AI, joined-up systems, change management, strategy and fractional leadership, and AI adoption.
@@ -16,7 +16,7 @@ Key facts:
 - [Joined-Up Systems: connect the tools you have](https://www.corbelle.ai/joined-up-systems.html): Stop re-keying the same data into three places. Corbelle connects the systems you already have so information lives once.
 - [Change Management for growing businesses](https://www.corbelle.ai/change-management.html): New ways of working only stick if people own them. Change management that brings your team with you and is still working six months on.
 - [Strategy & Fractional Leadership](https://www.corbelle.ai/strategy-leadership.html): Senior direction without the full-time hire: independent assessments, roadmaps, partner selection and a fractional technology and operations lead.
-- [AI implementation and executive training | Corbelle](https://www.corbelle.ai/ai-adoption.html): AI training for executives, and practical help getting everyone else to use it. Fix the process, pick the uses that pay, train people more than once.
+- [AI Activation and executive training | Corbelle](https://www.corbelle.ai/ai-adoption.html): AI training for executives, and practical help getting everyone else to use it. Fix the process, pick the uses that pay, train people more than once.
 
 ## About
 - [About Brendan Ellis and Corbelle](https://www.corbelle.ai/about.html): Brendan Ellis is an accountant who led data teams. EY, Deloitte and NBCUniversal, then Head of Data at Shawbrook Bank and Pantheon Ventures. Now founder of Corbelle.
