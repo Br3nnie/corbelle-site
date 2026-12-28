@@ -133,7 +133,7 @@ lines = ['# Corbelle', '',
  '- Company: Corbelle Limited, registered in England and Wales, company number 08106968.',
  '- Specialist partners (cyber security, branding, software builds) are brought in under one plan. '
  '',
- '## Services', '- Technology decisions, problem first, and thinking like a CFO: ' + SITE + '/'] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
+ '## Services', '- Technology Decisions, Problem First and The CFO Test: ' + SITE + '/'] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
  '', '## About', link('about.html', '/about.html'), link('proof.html', '/proof.html'), link('contact.html', '/contact.html'),
  '', '## Articles'] + [link(f, REDESIGN[f][0]) for f in ARTICLES] + [
  '', '## Tools', link('tools.html', '/tools.html')] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] == 'Tools'] + [
