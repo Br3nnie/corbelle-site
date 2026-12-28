@@ -1,11 +1,10 @@
 # Corbelle
 
-> Corbelle is a London-based business optimisation practice founded by Brendan Ellis (ACCA Fellow, former Head of Data). It helps UK owner-led businesses with 50 to 400 staff find the hours lost to manual work, connect the systems they already have, and adopt AI safely. Work is fixed price and people first, and starts with a free time audit.
+> Corbelle is a data and technology consultancy founded by Brendan Ellis (ACCA Fellow, former Head of Data). It helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back. The problem comes first, then the numbers, then the technology. Work is for a fixed fee, agreed before it starts.
 
 Key facts:
-- Who it is for: owners and managing directors of UK owner-led businesses with 50 to 400 staff.
-- Average time saved: 7 hours per person, per week.
-- First step: a free 30-minute time audit call, https://cal.com/brennie/30min
+- Who it is for: owners and partners of firms with 50 to 300 people and no CTO or senior data leader.
+- First step: a 30-minute call, https://cal.com/brennie/30min
 - Contact: hello@corbelle.ai
 - Company: Corbelle Limited, registered in England and Wales, company number 08106968.
 - Specialist partners (cyber security, data engineering, branding, software builds) are brought in under one plan. Where a partner or vendor pays Corbelle a revenue share, Corbelle says so up front.
@@ -27,7 +26,7 @@ Key facts:
 - [Case studies: process and AI results](https://www.corbelle.ai/case-studies.html): Real Corbelle client work: what was broken, what we changed, and what it's worth now.
 - [Specialist partners](https://www.corbelle.ai/partners.html): Corbelle stays deliberately small and brings in trusted specialists for cyber security, data engineering, branding and software builds, under one plan.
 
-## Insights
+## Articles
 - [5 manual jobs every growing business still does](https://www.corbelle.ai/five-manual-jobs.html): Five manual jobs quietly eating hours in growing UK businesses, and the cheapest way to stop each one, usually with tools you already own.
 - [You need a Tuesday strategy, not an AI strategy](https://www.corbelle.ai/tuesday-strategy.html): Most owner-led businesses don't need an AI strategy deck. They need to know what AI should do on a normal Tuesday. Here's how to find it.
 - [Busy isn't a badge. It's a symptom.](https://www.corbelle.ai/busy-is-a-symptom.html): When everyone is busy, it's tempting to hire. But busy is usually a symptom of broken processes, not a shortage of people.

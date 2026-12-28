@@ -18,7 +18,7 @@ REDESIGN = {
  'case-studies.html':        ('/case-studies.html', 'Case studies: process and AI results — Corbelle'),
  'about.html':               ('/about.html', 'About Brendan Ellis and Corbelle'),
  'partners.html':            ('/partners.html', 'Specialist partners — Corbelle'),
- 'insights.html':            ('/insights.html', 'Insights on process, automation and AI — Corbelle'),
+ 'insights.html':            ('/insights.html', 'Articles on technology, process and AI | Corbelle'),
  'tools.html':               ('/tools.html', 'Tools for process, AI and cost decisions — Corbelle'),
  'five-manual-jobs.html':    ('/five-manual-jobs.html', '5 manual jobs every growing business still does — Corbelle'),
  'tuesday-strategy.html':    ('/tuesday-strategy.html', 'You need a Tuesday strategy, not an AI strategy — Corbelle'),

@@ -10,7 +10,7 @@ ENTITY = 'Corbelle Limited'
 NUMBER = '08106968'
 ADDRESS = '21 Seely Road, London, England, SW17 9QP'
 ICO_NUMBER = ''  # add once the ICO confirms it, then rerun this script
-UPDATED = 'November 2026'
+UPDATED = 'December 2026'
 EMAIL = 'hello@corbelle.ai'
 
 def page(fn, title, h1, desc, body):
@@ -43,7 +43,7 @@ privacy = f'''
 <p>We are the controller of the personal data described here{' and are registered with the Information Commissioner&#x27;s Office (registration number ' + ICO_NUMBER + ')' if ICO_NUMBER else ''}. If you have any questions, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>What we collect and why</h2>
-<p><strong>When you send an enquiry.</strong> Your name, business name, work email, team size and anything you tell us in your message. Your message is delivered to our inbox by FormSubmit, a form-to-email service. Before it sends, FormSubmit asks you to complete a Google reCAPTCHA check to stop spam; Google processes your IP address and browser details for that check under its own privacy policy. We use it to reply to you and, if we work together, to manage that relationship. Our lawful basis is legitimate interests (responding to people who contact us) or taking steps at your request before entering a contract.</p>
+<p><strong>When you send an enquiry.</strong> Your name, business name, email and anything you tell us in your message. Your message is delivered to our inbox by FormSubmit, a form-to-email service. Before it sends, FormSubmit asks you to complete a Google reCAPTCHA check to stop spam; Google processes your IP address and browser details for that check under its own privacy policy. We use it to reply to you and, if we work together, to manage that relationship. Our lawful basis is legitimate interests (responding to people who contact us) or taking steps at your request before entering a contract.</p>
 <p><strong>When you book a call.</strong> Bookings are handled by Cal.com. They collect your name, email and the details you choose to share, and pass them to us so we can hold the meeting. Lawful basis: taking steps at your request before entering a contract.</p>
 <p><strong>When you subscribe to our newsletter.</strong> Your first name, last name and email address, held by our email provider, Kit. We use them to send you our newsletter. Lawful basis: your consent, which you can withdraw at any time using the unsubscribe link in every email.</p>
 <p><strong>Spam protection on our sign-up forms.</strong> Some forms (such as the Process Pain Check) use ALTCHA, a privacy-friendly "I'm not a robot" check. Your browser solves a small puzzle, and our own server checks the answer. It doesn't use cookies or track you. The ALTCHA script is loaded from the jsDelivr content network, which sees your IP address when it delivers the file.</p>

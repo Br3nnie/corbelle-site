@@ -29,7 +29,7 @@ SERVICES = {  # file: service type
 }
 SECTION = {  # breadcrumb parent for pages below the top level
  **{f: ('What we do', '/services.html') for f in SERVICES},
- **{f: ('Insights', '/insights.html') for f in ['five-manual-jobs.html', 'tuesday-strategy.html', 'busy-is-a-symptom.html', 'chatgpt-padded-quote.html', 'who-sees-the-ai-bill.html']},
+ **{f: ('Articles', '/insights.html') for f in ['five-manual-jobs.html', 'tuesday-strategy.html', 'busy-is-a-symptom.html', 'chatgpt-padded-quote.html', 'who-sees-the-ai-bill.html']},
  'case-studies.html': ('Experience', '/experience.html'),
  'partners.html': ('About', '/about.html'),
  **{f: ('Tools', '/tools.html') for f in ['aicost.html', 'process-pain-check.html', 'clarity-engine.html', 'costofinaction.html', 'magneticleadership.html', 'usecasegameplan.html']},
@@ -48,14 +48,13 @@ ORG_NODE = {
  'name': 'Corbelle', 'legalName': 'Corbelle Limited', 'url': SITE + '/',
  'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/favicon.svg'},
  'image': SITE + '/assets/og-corbelle.jpg',
- 'description': 'Corbelle is a London-based business optimisation practice that helps UK owner-led businesses with 50 to 400 staff find the hours lost to manual work, connect their systems and adopt AI safely.',
- 'slogan': 'Less busywork, more business.',
+ 'description': 'Corbelle is a data and technology consultancy that helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back.',
  'email': 'hello@corbelle.ai',
  'address': {'@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'},
  'areaServed': {'@type': 'Country', 'name': 'United Kingdom'},
  'identifier': {'@type': 'PropertyValue', 'propertyID': 'Companies House company number', 'value': '08106968'},
  'founder': {'@id': PERSON},
- 'knowsAbout': ['Business process improvement', 'Process automation', 'Systems integration', 'AI adoption', 'Change management', 'Fractional leadership'],
+ 'knowsAbout': ['Technology decisions', 'Choosing software and IT partners', 'Business process improvement', 'Data and reporting', 'Cost of technology', 'AI adoption'],
  'sameAs': [LINKEDIN_CO, COMPANIES_HOUSE],
 }
 PERSON_NODE = {
@@ -63,7 +62,7 @@ PERSON_NODE = {
  'worksFor': {'@id': ORG}, 'url': SITE + '/about.html', 'image': SITE + '/assets/bren-headshot.jpg',
  'description': 'Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media.',
  'hasCredential': {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'Professional certification', 'name': 'Fellow of the Association of Chartered Certified Accountants (FCCA)'},
- 'knowsAbout': ['Business optimisation', 'Data leadership', 'AI adoption', 'Process automation'],
+ 'knowsAbout': ['Technology decisions', 'Data leadership', 'AI adoption', 'Process automation'],
  'sameAs': [LINKEDIN_ME, SPEAKING],
 }
 WEBSITE_NODE = {'@type': 'WebSite', '@id': WEBSITE, 'url': SITE + '/', 'name': 'Corbelle', 'publisher': {'@id': ORG}, 'inLanguage': 'en-GB'}
@@ -94,7 +93,7 @@ def graph_for(f, path, s):
     if f in SERVICES:
         nodes.append({'@type': 'Service', '@id': url + '#service', 'name': name, 'serviceType': SERVICES[f], 'url': url,
                       'description': desc, 'provider': {'@id': ORG}, 'areaServed': {'@type': 'Country', 'name': 'United Kingdom'},
-                      'audience': {'@type': 'BusinessAudience', 'audienceType': 'UK owner-led businesses with 50 to 400 staff'}})
+                      'audience': {'@type': 'BusinessAudience', 'audienceType': 'Owner-run and partner-run firms with 50 to 300 people'}})
         page['mainEntity'] = {'@id': url + '#service'}
     if 'class="byline"' in s:
         h1 = text(re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S).group(1))
@@ -108,7 +107,7 @@ def graph_for(f, path, s):
         nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'mainEntity': qa, 'isPartOf': {'@id': url + '#webpage'}})
     return {'@context': 'https://schema.org', '@graph': nodes}
 
-AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media. Brendan helps UK owner-led businesses find the hours lost to manual work and give them back.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
+AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media. Brendan helps owners and partners make technology decisions that pay back.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
 
 pages = {**{f: v[0] for f, v in REDESIGN.items()}, **{f: v[0] for f, v in LEGACY.items()}}
 done = []
@@ -130,15 +129,14 @@ def name_of(f):
     t = text(re.search(r'<title>(.*?)</title>', open(f, encoding='utf-8').read(), re.S).group(1))
     return re.sub(r'\s+—\s+Corbelle$', '', t)
 link = lambda f, path: f'- [{name_of(f)}]({SITE}{path}): {desc_of(f)}'
-ARTICLES = [f for f in REDESIGN if f in SECTION and SECTION[f][0] == 'Insights']
+ARTICLES = [f for f in REDESIGN if f in SECTION and SECTION[f][0] == 'Articles']
 lines = ['# Corbelle', '',
- '> Corbelle is a London-based business optimisation practice founded by Brendan Ellis (ACCA Fellow, former Head of Data). '
- 'It helps UK owner-led businesses with 50 to 400 staff find the hours lost to manual work, connect the systems they already have, '
- 'and adopt AI safely. Work is fixed price and people first, and starts with a free time audit.', '',
+ '> Corbelle is a data and technology consultancy founded by Brendan Ellis (ACCA Fellow, former Head of Data). '
+ 'It helps owner-run and partner-run firms with 50 to 300 people make technology decisions that pay back. '
+ 'The problem comes first, then the numbers, then the technology. Work is for a fixed fee, agreed before it starts.', '',
  'Key facts:',
- '- Who it is for: owners and managing directors of UK owner-led businesses with 50 to 400 staff.',
- '- Average time saved: 7 hours per person, per week.',
- '- First step: a free 30-minute time audit call, https://cal.com/brennie/30min',
+ '- Who it is for: owners and partners of firms with 50 to 300 people and no CTO or senior data leader.',
+ '- First step: a 30-minute call, https://cal.com/brennie/30min',
  '- Contact: hello@corbelle.ai',
  '- Company: Corbelle Limited, registered in England and Wales, company number 08106968.',
  '- Specialist partners (cyber security, data engineering, branding, software builds) are brought in under one plan. '
@@ -146,7 +144,7 @@ lines = ['# Corbelle', '',
  '## Services', link('services.html', '/services.html')] + [link(f, REDESIGN[f][0]) for f in SERVICES] + [
  '', '## About', link('about.html', '/about.html'), link('proof.html', '/proof.html'), link('contact.html', '/contact.html'), link('experience.html', '/experience.html'),
  link('case-studies.html', '/case-studies.html'), link('partners.html', '/partners.html'),
- '', '## Insights'] + [link(f, REDESIGN[f][0]) for f in ARTICLES] + [
+ '', '## Articles'] + [link(f, REDESIGN[f][0]) for f in ARTICLES] + [
  '', '## Tools', link('tools.html', '/tools.html')] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] == 'Tools'] + [
  '', '## Optional'] + [link(f, LEGACY[f][0]) for f in LEGACY if SECTION.get(f, ('',))[0] != 'Tools'] + [
  link('privacy.html', '/privacy.html'), link('terms.html', '/terms.html'), '']
