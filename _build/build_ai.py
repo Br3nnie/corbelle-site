@@ -52,7 +52,7 @@ ORG_NODE = {
 PERSON_NODE = {
  '@type': 'Person', '@id': PERSON, 'name': 'Brendan Ellis', 'jobTitle': 'Founder',
  'worksFor': {'@id': ORG}, 'url': SITE + '/about.html', 'image': SITE + '/assets/bren-headshot.jpg',
- 'description': 'Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media.',
+ 'description': 'Founder of Corbelle. An accountant (ACCA Fellow) who led data teams, with over 20 years across Big 4, banking, private equity and media.',
  'hasCredential': {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'Professional certification', 'name': 'Fellow of the Association of Chartered Certified Accountants (FCCA)'},
  'knowsAbout': ['Technology decisions', 'Data leadership', 'AI adoption', 'Process automation'],
  'sameAs': [LINKEDIN_ME, SPEAKING],
@@ -99,7 +99,7 @@ def graph_for(f, path, s):
         nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'mainEntity': qa, 'isPartOf': {'@id': url + '#webpage'}})
     return {'@context': 'https://schema.org', '@graph': nodes}
 
-AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. ACCA Fellow and former Head of Data, with twenty years across Big 4, banking, private equity and media. Brendan helps owners and partners make good technology decisions.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
+AUTHOR_BOX = '''<!-- author:start --><div class="author-box"><img src="assets/bren-headshot.jpg" alt="Brendan Ellis" loading="lazy" /><div><p class="ab-name">Written by Brendan Ellis</p><p class="ab-bio">Founder of Corbelle. An accountant (ACCA Fellow) who led data teams, with over 20 years across Big 4, banking, private equity and media. Brendan helps owners and partners make good technology decisions.</p><p class="ab-links"><a href="about.html">More about Brendan</a><span>·</span><a href="https://www.linkedin.com/in/brendanmellis" target="_blank" rel="noopener">LinkedIn</a></p></div></div><!-- author:end -->'''
 
 pages = {**{f: v[0] for f, v in REDESIGN.items()}, **{f: v[0] for f, v in LEGACY.items()}}
 done = []

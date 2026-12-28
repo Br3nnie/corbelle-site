@@ -159,3 +159,4 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 @media (max-width:860px){.ft{flex-direction:column;align-items:flex-start;gap:14px;padding:32px 0 18px}.ft img{width:108px}footer nav{flex-wrap:wrap;justify-content:space-between;gap:4px 10px;width:100%}.aib .w{padding-top:64px;padding-bottom:64px}.case+.end .sh{height:400px}}
 .abt h2{word-spacing:.08em}
 .abh h1 em{white-space:nowrap}
+.E .fnd h2 em{color:#DF2540}
