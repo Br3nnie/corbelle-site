@@ -25,7 +25,7 @@ Key facts:
 - [Who sees the AI bill?](https://www.corbelle.ai/who-sees-the-ai-bill.html): AI tools are cheap to try and easy to forget. Once they sit inside core processes, usage costs grow quietly. Who owns the bill in your business?
 
 ## Tools
-- [Tools: put a number on it | Corbelle](https://www.corbelle.ai/tools.html): Three free calculators from Corbelle. Cost a manual job, check what an AI idea will cost to run, or price the decision to do nothing.
+- [Tools: put a number on it | Corbelle](https://www.corbelle.ai/tools.html): Three free calculators from Corbelle. Test if a spend is worth it, check what an AI idea will cost to run, or price the decision to do nothing.
 - [AI Implementation Cost Validator](https://www.corbelle.ai/aicost): Model the operating cost of an AI implementation before usage, seats, review and overhead turn it into an uncontrolled expense.
 - [Cost of Inaction Diagnostic](https://www.corbelle.ai/costofinaction): Put a board-level financial frame around deferring a technology investment, before operating drag, risk and lost growth force the decision.
 

@@ -42,16 +42,44 @@ if (motion) {
   });
 }
 
-// Homepage calculator. 46 working weeks, 20% employer costs, 1,725 working hours a year.
+// The CFO Test. 46 working weeks, 20% employer costs, 1,725 working hours a year. Passes if it pays back within 12 months.
 const people = document.getElementById('people');
 if (people) {
   const $ = id => document.getElementById(id);
   const gbp = n => '£' + Math.round(n).toLocaleString('en-GB');
-  const update = () => {
-    const p = +$('people').value, h = +$('hours').value, s = +$('salary').value;
-    $('o-people').textContent = p; $('o-hours').textContent = h; $('o-salary').textContent = gbp(s);
-    $('total').textContent = gbp(Math.round(p * h * 46 * (s * 1.2 / 1725) / 100) * 100);
+  const AIMS = {
+    revenue: ['increase revenue', 'Extra revenue a year'],
+    cost: ['cut cost', ''],
+    margin: ['protect margin', 'Margin you’d lose a year'],
+    risk: ['reduce risk', 'What that risk could cost you a year']
   };
-  ['people', 'hours', 'salary'].forEach(id => $(id).addEventListener('input', update));
+  const NOTES = {
+    revenue: 'Payback uses the profit on that revenue, because extra sales have costs too.',
+    cost: 'Wages are based on 46 weeks a year, plus 20% for employer costs.',
+    margin: 'Use the profit you’d keep, before tax.',
+    risk: 'Use what it would cost if it happened, times how likely it is in a year.'
+  };
+  const update = () => {
+    const aim = document.querySelector('[name=aim]:checked').value;
+    document.querySelectorAll('.f-cost').forEach(e => { e.hidden = aim !== 'cost'; });
+    document.querySelectorAll('.f-value').forEach(e => { e.hidden = aim === 'cost'; });
+    document.querySelectorAll('.f-revenue').forEach(e => { e.hidden = aim !== 'revenue'; });
+    if (aim !== 'cost') document.querySelector('[for=value]').textContent = AIMS[aim][1];
+    const v = id => +$(id).value;
+    ['people', 'hours'].forEach(id => { $('o-' + id).textContent = v(id); });
+    ['salary', 'value', 'spend'].forEach(id => { $('o-' + id).textContent = gbp(v(id)); });
+    ['gone', 'keep'].forEach(id => { $('o-' + id).textContent = v(id) + '%'; });
+    const wages = v('people') * v('hours') * 46 * (v('salary') * 1.2 / 1725) * v('gone') / 100;
+    const worth = aim === 'cost' ? Math.max(100, Math.round(wages / 100) * 100) : v('value');
+    const back = aim === 'revenue' ? worth * v('keep') / 100 : worth;
+    const months = Math.ceil(v('spend') * 12 / back);
+    const pass = months <= 12;
+    const time = months > 60 ? 'take more than 5 years to pay for itself' : 'pay for itself in ' + months + (months === 1 ? ' month' : ' months');
+    $('line').textContent = '“This matters because it will ' + AIMS[aim][0] + ' by roughly ' + gbp(worth) + ' a year, and ' + time + '.”';
+    $('verdict').textContent = pass ? 'Passes the CFO Test.' : 'Don’t spend it yet.';
+    $('answer').classList.toggle('pass', pass);
+    $('how').textContent = 'To pass, it has to pay for itself within 12 months. ' + NOTES[aim];
+  };
+  $('calculator').addEventListener('input', update);
   update();
 }
