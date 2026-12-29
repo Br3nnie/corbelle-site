@@ -174,3 +174,4 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 .ppl blockquote{grid-area:q;align-self:start;line-height:1.38;font-weight:600;text-wrap:pretty}.E .ppl .fc{grid-area:i;width:64px;height:64px}.ppl figcaption{grid-area:c}.ppl figcaption b{display:block}
 @media (max-width:860px){.E .ppl{padding:64px 0}.ppl .w,.p3 .w{grid-template-columns:minmax(0,1fr);gap:16px}.ppl figure{padding:26px 22px}}
 .ppl .w{grid-auto-rows:1fr}.ppl figcaption{font-size:var(--xs);line-height:1.4}.ppl figcaption b{font-size:var(--s)}.ppl .fc,.ppl figcaption{align-self:start}.ppl figcaption{padding-top:8px}
+.tri .tl span{text-wrap:balance}
