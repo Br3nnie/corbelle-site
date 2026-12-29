@@ -183,9 +183,7 @@ footer nav{display:flex;gap:32px}footer nav a{color:#fff;text-decoration:none;fo
 .gd{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;align-content:start;min-height:130px}.gd:has(.f-cost[hidden]){align-content:center}.tst .rg{padding-top:10px;align-items:baseline}.tst .rg label{font-size:var(--xs)}.tst .rg input{height:30px}.tst .cst{padding-top:18px}
 .ans{background:#0B3A43;color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.E .ans .vd{font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:var(--l);line-height:1;color:#FF6373;margin:0}.E .ans.pass .vd{color:#5FD0D3}.E .ans .ld{margin:16px 0 24px;line-height:1.4}.E .ans .nt{color:#C9D6D8;margin:18px 0 0}
 @media (max-width:860px){.E .three{padding:48px 0}.tst{grid-template-columns:minmax(0,1fr);margin-top:24px}.qs{padding:22px 18px 14px}.aim{grid-template-columns:1fr 1fr}.aim span{min-height:44px}.gd{column-gap:18px;min-height:0}.tst .rg{column-gap:4px}.ans{padding:24px 18px}}
-/* Closing section. The whole photo, never cropped, same size on every page. */
-.end{--ph:400px}.end .sh{overflow:hidden}.end .sh img{display:block;width:100%;height:auto;aspect-ratio:3/4}
-@media (min-width:861px){.end .w{position:static;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;height:var(--ph);padding-top:0;padding-bottom:0}.end .sh{position:absolute;right:0;top:0;height:100%;width:calc(var(--ph)*.75)}.end h2{max-width:min(62%,calc(100vw - var(--ph)*.75 - 110px))}.end .tx{max-width:min(440px,calc(100vw - var(--ph)*.75 - 110px))}}
-@media (max-width:860px){.end .sh{position:static;width:225px;height:auto;margin:36px 0 0}}
+/* Closing section. Whole photo beside the words, same size on every page. */
+.E .end .w{display:grid;grid-template:"p ." 1fr "p h" auto "p t" auto "p ." 1fr/285px minmax(0,1fr);column-gap:clamp(48px,6vw,88px);padding-top:48px;padding-bottom:48px}.E .end h2{grid-area:h;max-width:none}.E .end .tx{grid-area:t;margin-top:24px;max-width:480px}.end .sh{grid-area:p}.end .sh img{display:block;width:100%;height:auto;aspect-ratio:3/4}
+@media (max-width:860px){.E .end .w{grid-template:"p h" auto "t t" auto/112px minmax(0,1fr);column-gap:20px;align-items:center}.E .end .sh{width:112px;height:auto;margin:0}}
 .E .three .tx{display:grid;gap:14px}.E .three .tx>*{margin:0;padding:0}.E .three .tx{padding:0}
-@media (min-width:861px){.end .tx{margin-top:28px}}
