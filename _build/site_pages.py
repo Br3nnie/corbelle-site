@@ -5,6 +5,7 @@ Add every new page here; build_seo.py fails if a page is missing."""
 # Redesign pages: build_meta.py manages description + canonical; only the title is set here.
 REDESIGN = {
  'index.html':               ('/', 'Corbelle: good technology decisions for owners and partners'),
+ 'cfo-test.html':            ('/cfo-test.html', 'The CFO Test: is it worth the money? | Corbelle'),
  'proof.html':               ('/proof.html', 'Proof: what changed for our clients | Corbelle'),
  'contact.html':             ('/contact.html', 'Contact Corbelle'),
  'ai-adoption.html':         ('/ai-adoption.html', 'AI Activation, Executive Training and Adoption | Corbelle'),

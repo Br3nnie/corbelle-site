@@ -290,7 +290,7 @@ ins = f'''<header class="page-hero" style="padding-bottom:80px">
     <div class="start-box">
       <span class="lab">Popular</span>
       <h3>Start here</h3>
-      <a class="row" href="/#calculator">Cost of busywork calculator<span>→</span></a>
+      <a class="row" href="/cfo-test.html">Cost of busywork calculator<span>→</span></a>
       <a class="row" href="/usecasegameplan">AI Use Case Gameplan<span>→</span></a>
       <a class="row" href="/aicost">AI Cost Validator<span>→</span></a>
     </div>
