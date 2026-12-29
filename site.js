@@ -48,16 +48,16 @@ if (people) {
   const $ = id => document.getElementById(id);
   const gbp = n => '£' + Math.round(n).toLocaleString('en-GB');
   const AIMS = {
-    revenue: ['increase revenue', 'Extra revenue a year'],
+    revenue: ['increase revenue', 'New sales'],
     cost: ['cut cost', ''],
-    margin: ['protect margin', 'Margin you’d lose a year'],
-    risk: ['reduce risk', 'What that risk could cost you a year']
+    margin: ['protect margin', 'Margin you’d lose'],
+    risk: ['reduce risk', 'Likely cost']
   };
   const NOTES = {
-    revenue: 'Payback uses the profit on that revenue, because extra sales have costs too.',
-    cost: 'Wages are based on 46 weeks a year, plus 20% for employer costs.',
+    revenue: 'Extra sales have costs too, so only the profit counts.',
+    cost: 'Wages include 20% for employer costs.',
     margin: 'Use the profit you’d keep, before tax.',
-    risk: 'Use what it would cost if it happened, times how likely it is in a year.'
+    risk: 'Use the cost if it happened, times the chance it does.'
   };
   const update = () => {
     const aim = document.querySelector('[name=aim]:checked').value;
@@ -77,7 +77,7 @@ if (people) {
     const time = months > 60 ? 'take more than 5 years to pay for itself' : 'pay for itself in ' + months + (months === 1 ? ' month' : ' months');
     $('line').textContent = '“This matters because it will ' + AIMS[aim][0] + ' by roughly ' + gbp(worth) + ' a year, and ' + time + '.”';
     $('verdict').textContent = pass ? 'Passes the CFO Test.' : 'Don’t spend it yet.';
-    $('answer').classList.toggle('pass', pass);
+    $('answer').parentElement.classList.toggle('pass', pass);
     $('how').textContent = 'To pass, it has to pay for itself within 12 months. ' + NOTES[aim];
   };
   $('calculator').addEventListener('input', update);
