@@ -27,7 +27,7 @@ HELP = f'''<aside class="article-side">
         <a class="ln" href="proof.html">See the proof{ARROW}</a>
       </div>
     </aside>'''
-CLOSE = f'''<section class="end"><div class="w"><h2>Rather talk it through?</h2><div class="tx"><p class="ld">Thirty minutes. Tell us the problem and who it's hurting.</p><a class="bt k" href="{CAL}" target="_blank" rel="noopener">Book a 30-minute call</a><p>Rather write? <a class="ml" href="contact.html">Send a message</a></p></div><div class="sh"><img loading="lazy" src="assets/site/stage.jpg" width="900" height="1312" alt="Brendan Ellis on stage"></div></div></section>'''
+CLOSE = f'''<section class="end"><div class="w"><h2>Rather talk it through?</h2><div class="tx"><p class="ld">Thirty minutes. Tell us the problem and who it's hurting.</p><a class="bt k" href="{CAL}" target="_blank" rel="noopener">Book a 30-minute call</a><p>Rather write? <a class="ml" href="contact.html">Send a message</a></p></div><div class="sh"><img loading="lazy" src="assets/site/cafe.jpg" width="768" height="1024" alt="Brendan Ellis in a café"></div></div></section>'''
 
 
 def convert(name, s):
