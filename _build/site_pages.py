@@ -4,17 +4,6 @@ Add every new page here; build_seo.py fails if a page is missing."""
 # file: (canonical path, title, description or None to keep the page's own)
 # Redesign pages: build_meta.py manages description + canonical; only the title is set here.
 REDESIGN = {
- 'index.html':               ('/', 'Corbelle — Business optimisation for owner-led businesses'),
- 'services.html':            ('/services.html', 'What we do: process, automation and AI — Corbelle'),
- 'time-process-audit.html':  ('/time-process-audit.html', 'Time & Process Audit for UK businesses — Corbelle'),
- 'automation-ai.html':       ('/automation-ai.html', 'Business Automation & AI Quick Wins — Corbelle'),
- 'joined-up-systems.html':   ('/joined-up-systems.html', 'Joined-Up Systems: connect the tools you have — Corbelle'),
- 'change-management.html':   ('/change-management.html', 'Change Management for growing businesses — Corbelle'),
- 'strategy-leadership.html': ('/strategy-leadership.html', 'Strategy & Fractional Leadership — Corbelle'),
- 'ai-adoption.html':         ('/ai-adoption.html', 'Practical AI Adoption for owner-led businesses — Corbelle'),
- 'experience.html':          ('/experience.html', 'Experience and track record — Corbelle'),
- 'case-studies.html':        ('/case-studies.html', 'Case studies: process and AI results — Corbelle'),
- 'about.html':               ('/about.html', 'Our story: about Corbelle and Brendan Ellis'),
  'partners.html':            ('/partners.html', 'Specialist partners — Corbelle'),
  'insights.html':            ('/insights.html', 'Insights on process, automation and AI — Corbelle'),
  'tools.html':               ('/tools.html', 'Tools for process, AI and cost decisions — Corbelle'),
@@ -23,7 +12,6 @@ REDESIGN = {
  'busy-is-a-symptom.html':   ('/busy-is-a-symptom.html', "Busy isn't a badge. It's a symptom. — Corbelle"),
  'chatgpt-padded-quote.html':('/chatgpt-padded-quote.html', 'Before you approve a ChatGPT-padded tech quote — Corbelle'),
  'who-sees-the-ai-bill.html':('/who-sees-the-ai-bill.html', 'Who sees the AI bill? — Corbelle'),
- 'privacy.html':             ('/privacy.html', 'Privacy policy — Corbelle'),
  'terms.html':               ('/terms.html', 'Website terms — Corbelle'),
  'cookies.html':             ('/cookies.html', 'Cookie policy — Corbelle'),
 }
@@ -55,3 +43,9 @@ NOINDEX = {
  'ai-suite-upgrade.html': 'noindex,nofollow',
  'privateinvite.html': 'noindex,nofollow',
 }
+
+# The new site (31 Dec 2026). Made outside this repo and copied in whole, with its own
+# titles, descriptions and share tags, so build_meta.py and build_seo.py must not rewrite it.
+ONE = {f: ('/' if f == 'index.html' else '/' + f, None) for f in (
+ 'index.html', 'problem-first.html', 'cfo-test.html', 'technology-decisions.html',
+ 'ai-activation.html', 'executive-training.html', 'ai-adoption.html', 'privacy.html')}

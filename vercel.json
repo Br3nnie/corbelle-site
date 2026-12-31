@@ -32,98 +32,98 @@
     },
     {
       "source": "/contact",
-      "destination": "/#contact",
+      "destination": "/#book",
       "permanent": true
     },
     {
       "source": "/contact.html",
-      "destination": "/#contact",
+      "destination": "/#book",
       "permanent": true
     },
     {
       "source": "/method",
-      "destination": "/services.html",
-      "permanent": true
+      "destination": "/#what",
+      "permanent": false
     },
     {
       "source": "/method.html",
-      "destination": "/services.html",
-      "permanent": true
+      "destination": "/#what",
+      "permanent": false
     },
     {
       "source": "/testimonials",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/testimonials/",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/testimonials.html",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/case-studies/corporate-finance-group",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/case-studies/corporate-finance-group/",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/case-studies/ai-transformation-private-equity",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/case-studies/ai-transformation-private-equity/",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/casesudy",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/casesudy/",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/casesudy.html",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/casestudy",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/case-study",
-      "destination": "/case-studies.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/founder-track-record.html",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/about",
-      "destination": "/about.html",
-      "permanent": true
+      "destination": "/#about",
+      "permanent": false
     },
     {
       "source": "/services",
-      "destination": "/services.html",
-      "permanent": true
+      "destination": "/#what",
+      "permanent": false
     },
     {
       "source": "/insights",
@@ -132,8 +132,8 @@
     },
     {
       "source": "/experience",
-      "destination": "/experience.html",
-      "permanent": true
+      "destination": "/#proof",
+      "permanent": false
     },
     {
       "source": "/partners",
@@ -168,6 +168,86 @@
     {
       "source": "/transcript-reveals.html",
       "destination": "/problemdiagnostic",
+      "permanent": false
+    },
+    {
+      "source": "/services.html",
+      "destination": "/#what",
+      "permanent": false
+    },
+    {
+      "source": "/experience.html",
+      "destination": "/#proof",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/#proof",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies.html",
+      "destination": "/#proof",
+      "permanent": false
+    },
+    {
+      "source": "/about.html",
+      "destination": "/#about",
+      "permanent": false
+    },
+    {
+      "source": "/time-process-audit",
+      "destination": "/problem-first.html",
+      "permanent": false
+    },
+    {
+      "source": "/time-process-audit.html",
+      "destination": "/problem-first.html",
+      "permanent": false
+    },
+    {
+      "source": "/automation-ai",
+      "destination": "/ai-activation.html",
+      "permanent": false
+    },
+    {
+      "source": "/automation-ai.html",
+      "destination": "/ai-activation.html",
+      "permanent": false
+    },
+    {
+      "source": "/joined-up-systems",
+      "destination": "/technology-decisions.html",
+      "permanent": false
+    },
+    {
+      "source": "/joined-up-systems.html",
+      "destination": "/technology-decisions.html",
+      "permanent": false
+    },
+    {
+      "source": "/change-management",
+      "destination": "/ai-adoption.html",
+      "permanent": false
+    },
+    {
+      "source": "/change-management.html",
+      "destination": "/ai-adoption.html",
+      "permanent": false
+    },
+    {
+      "source": "/strategy-leadership",
+      "destination": "/technology-decisions.html",
+      "permanent": false
+    },
+    {
+      "source": "/strategy-leadership.html",
+      "destination": "/technology-decisions.html",
+      "permanent": false
+    },
+    {
+      "source": "/case-studies/",
+      "destination": "/#proof",
       "permanent": false
     }
   ],
@@ -271,14 +351,6 @@
     {
       "source": "/magneticleadership/:path*",
       "destination": "/magneticleadership.html"
-    },
-    {
-      "source": "/case-studies",
-      "destination": "/case-studies.html"
-    },
-    {
-      "source": "/case-studies/",
-      "destination": "/case-studies.html"
     }
   ],
   "headers": [

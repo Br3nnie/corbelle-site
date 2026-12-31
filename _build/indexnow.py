@@ -9,7 +9,7 @@ The key is public by design: it must also be served at /<key>.txt.
 """
 import glob, json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from site_pages import REDESIGN, LEGACY
+from site_pages import REDESIGN, LEGACY, ONE
 
 HOST = 'www.corbelle.ai'
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
@@ -18,7 +18,7 @@ if len(keys) != 1:
     sys.exit(f'Expected one IndexNow key file at the site root, found {keys}')
 KEY = keys[0][:-4]
 
-pages = {f: p for f, (p, *_) in {**REDESIGN, **LEGACY}.items()}
+pages = {f: p for f, (p, *_) in {**REDESIGN, **LEGACY, **ONE}.items()}
 if '--all' in sys.argv:
     files = list(pages)
 else:
