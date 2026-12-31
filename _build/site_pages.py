@@ -20,19 +20,9 @@ REDESIGN = {
 LEGACY = {
  'aicost.html': ('/aicost', 'AI Implementation Cost Validator — Corbelle', None),
  'process-pain-check.html': ('/check', 'The Process Pain Check — Corbelle', None),
- 'clarity-engine.html': ('/clarity-engine', 'Clarity Engine: structured decision memos — Corbelle',
-    'A Corbelle skill that turns high-stakes choices into structured decision memos, explicit trade-offs and scheduled retrospectives.'),
  'costofinaction.html': ('/costofinaction', 'Cost of Inaction Diagnostic — Corbelle',
     'Put a board-level financial frame around deferring a technology investment, before operating drag, risk and lost growth force the decision.'),
- 'magneticleadership.html': ('/magneticleadership', 'Magnetic Leadership tool — Corbelle',
-    'A Corbelle tool for leaders who want to build trust, presence and influence with their team and board.'),
  'usecasegameplan.html': ('/usecasegameplan', 'AI Use Case Gameplan — Corbelle', None),
- 'real-problem-diagnostic.html': ('/problemdiagnostic', 'The Real Problem Diagnostic — Corbelle', None),
- 'performance_ceiling.html': ('/performance-ceiling', 'The Performance Ceiling: research paper — Corbelle',
-    "Why performance and fitness brands are about to repeat financial services' most expensive technology mistakes, and how to avoid them."),
- 'million-pound-plan.html': ('/mpp', 'The Million-Pound Operating Plan — Corbelle', None),
- 'programme/index.html': ('/programme/', 'The Leadership Credibility Programme — Corbelle',
-    'A 90-day partnership for senior leaders who have the title and are ready to own it: board presentations, hard conversations and decisions.'),
 }
 
 # Hidden from search: noindex, never in the sitemap.
@@ -42,6 +32,13 @@ NOINDEX = {
  'thankyou/index.html': 'noindex',
  'ai-suite-upgrade.html': 'noindex,nofollow',
  'privateinvite.html': 'noindex,nofollow',
+ # Parked offers and off-topic pages. Still live for anyone with the link.
+ 'programme/index.html': 'noindex',
+ 'real-problem-diagnostic.html': 'noindex',
+ 'clarity-engine.html': 'noindex',
+ 'million-pound-plan.html': 'noindex',
+ 'magneticleadership.html': 'noindex',
+ 'performance_ceiling.html': 'noindex',
 }
 
 # The new site (31 Dec 2026). Made outside this repo and copied in whole, with its own

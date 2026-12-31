@@ -28,15 +28,9 @@ Key facts:
 - [Tools for process, AI and cost decisions](https://www.corbelle.ai/tools.html): Free and paid Corbelle tools: the CFO Test, AI Use Case Gameplan, AI Cost Validator and more.
 - [AI Implementation Cost Validator](https://www.corbelle.ai/aicost): Model the operating cost of an AI implementation before usage, seats, review and overhead turn it into an uncontrolled expense.
 - [The Process Pain Check](https://www.corbelle.ai/check): Find the costly process holding your organisation back, estimate what it consumes and discover the next decision that will move it forward.
-- [Clarity Engine: structured decision memos](https://www.corbelle.ai/clarity-engine): A Corbelle skill that turns high-stakes choices into structured decision memos, explicit trade-offs and scheduled retrospectives.
 - [Cost of Inaction Diagnostic](https://www.corbelle.ai/costofinaction): Put a board-level financial frame around deferring a technology investment, before operating drag, risk and lost growth force the decision.
-- [Magnetic Leadership tool](https://www.corbelle.ai/magneticleadership): A Corbelle tool for leaders who want to build trust, presence and influence with their team and board.
 - [AI Use Case Gameplan](https://www.corbelle.ai/usecasegameplan): Pressure-test one AI use case and get a clear, phased plan for what to fix first.
 
 ## Optional
-- [The Real Problem Diagnostic](https://www.corbelle.ai/problemdiagnostic): A clear, repeatable diagnostic for finding the real operational problem before investing in technology, people or another workaround.
-- [The Performance Ceiling: research paper](https://www.corbelle.ai/performance-ceiling): Why performance and fitness brands are about to repeat financial services' most expensive technology mistakes, and how to avoid them.
-- [The Million-Pound Operating Plan](https://www.corbelle.ai/mpp): A private Corbelle workbook for turning a zero-to-one business framework into a focused operating plan.
-- [The Leadership Credibility Programme](https://www.corbelle.ai/programme/): A 90-day partnership for senior leaders who have the title and are ready to own it: board presentations, hard conversations and decisions.
 - [Privacy policy](https://www.corbelle.ai/privacy.html): How Corbelle collects, uses and protects your personal data, and your rights under UK data protection law.
 - [Website terms](https://www.corbelle.ai/terms.html): The terms for using the Corbelle website, its articles and tools.
