@@ -1,0 +1,28 @@
+.co-head{position:sticky;top:0;z-index:500;display:block;font:400 16px/1.5 Inter,system-ui,sans-serif}.co-foot{display:block;font:400 16px/1.5 Inter,system-ui,sans-serif}html{scroll-padding-top:104px}@media print{.co-head,.co-foot{display:none}}
+.co{background:#FAFAF7}
+.co h1,.co h2{font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+.co :is(.eyebrow,.s-eyebrow,.kicker,.gp-kicker){font-weight:700;letter-spacing:.18em}
+/* buttons */
+.co :is(.btn,.s-btn,.gp-btn,.button){border-radius:99px!important;text-transform:none!important;letter-spacing:0!important;font-weight:700}
+.co :is(.btn.primary,.s-btn:not(.s-btn-ghost),.gp-btn,.button,.gp-play-compact){background:#00FFD5!important;border-color:#00FFD5!important;color:#00202A!important;box-shadow:0 10px 30px -10px rgba(0,255,213,.6)}
+.co :is(.btn.primary,.s-btn,.gp-btn,.button):hover{transform:translateY(-2px)}
+/* cards: rounded, soft shadow, no line on top */
+.co :is(.card,.quick-card,.group,.case-card,.pain-card,.problem,.step,.outcome,.assessment-shell,.number-card,.result-hero,.capture,.result-card,.method,.clarity-memo-preview,.clarity-steps div,.clarity-price-card,.clarity-account-card,.input-form,.advanced-assumptions,.results-dashboard,.metric-card,.insights-panel,.breakeven-panel,.case-study,.stage-card,.index-card,.callout,.gp-steps article,.gp-results-grid article,.gp-offer-grid div,.gp-testimonials blockquote,.hero-card){border-radius:20px!important;border-top-width:0;box-shadow:0 1px 2px rgba(0,32,42,.05),0 16px 36px -18px rgba(0,32,42,.22)}
+.co :is(.manual-baseline,.custom-estimate,.notice,.scan-actions,.option,.problem b,.formula,.score-band,.gp-guarantee,.memo-score,.clarity-fit-list li,.clarity-fit-list>div){border-radius:14px!important}
+.co :is(input:not([type=radio],[type=checkbox],[type=range]),select,textarea){border-radius:12px!important}
+.co :is(.section.dark,.final-cta,.clarity-note){border-top:0!important}
+.co :is(.clarity-section-intro){border-top:0;padding-top:0}
+/* light text where the background is dark */
+.co-costofinaction .hero .eyebrow,.co-aicost .hero-content .kicker,.co-process-pain-check .hero .eyebrow,.co-clarity-engine .clarity-hero .s-eyebrow,.co-clarity-engine .clarity-price-card>span,.co-usecasegameplan .gp-hero .gp-kicker,.co-usecasegameplan .gp-heading-light .gp-kicker,.co-performance_ceiling :is(.cover-series,.cover-title span,.cover-thesis-label,.about-inner .callout-label){color:#00FFD5!important}
+.co-real-problem-diagnostic [class*=dark] .kicker,.co-real-problem-diagnostic .section-deep .kicker{color:#00FFD5}
+.co-performance_ceiling .cover-thesis{border-radius:20px;border-left:0;background:#005366}
+.co-performance_ceiling .stage-num{color:#5E98A5}
+.co-real-problem-diagnostic .hero-card{background:#005366}
+.co-usecasegameplan .gp-checkout-note{color:#46606A}
+.co h1{font-weight:900!important}
+.co :is(.btn.green,.btn.btn-primary,.btn-primary){background:#00FFD5!important;border-color:#00FFD5!important;color:#00202A!important}
+.co-performance_ceiling .cover-thesis a{background:#00FFD5!important;color:#00202A!important;border-radius:99px!important}
+.co-costofinaction .shell :is(.card,.quick-card,.group,.panel,svg){min-width:0}.co-costofinaction .tab{flex:none}.co-costofinaction .card{overflow-x:auto}
+@media (max-width:767px){.co-costofinaction :is(.grid,.grid2,.two,.charts,.layout){grid-template-columns:minmax(0,1fr)!important}.co-costofinaction table{min-width:480px}.co-aicost .hero-actions{margin-top:20px}}
+.co-aicost :is(body,h1,h2,h3,p,button,input,select){font-family:Inter,system-ui,sans-serif!important}
+@media (max-width:1100px){.co-aicost .header-links,.co-aicost .header-actions{padding-top:24px}}

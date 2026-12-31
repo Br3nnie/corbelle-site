@@ -1,5 +1,5 @@
 /* Change --title to make every title calmer. 1 = same size as the reference, .7 = much quieter. */
-:root{--title:1;--deep:#003A47;--card:#005366;--night:#002A35;--foot:#001D25;--aqua:#00FFD5;--teal:#E56E6E;--light:#FAFAF7;--ink:#00202A;--grey:#46606A;--mist:#BFE6EC;--btn:#00FFD5}
+:root,:host{--title:1;--deep:#003A47;--card:#005366;--night:#002A35;--foot:#001D25;--aqua:#00FFD5;--teal:#E56E6E;--light:#FAFAF7;--ink:#00202A;--grey:#46606A;--mist:#BFE6EC;--btn:#00FFD5}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}body{font:400 16px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:var(--light);-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}ul,ol{list-style:none;padding:0}a{color:inherit}svg{width:20px;height:20px;flex:none}:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
 .w{max-width:1288px;margin:auto;padding-inline:24px}.c{position:relative;text-align:center}
 .bn{background:var(--aqua);font-size:14px;font-weight:500}.bn .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}.bn a{text-underline-offset:2px}.bn button{border:0;background:none;color:inherit;width:44px;height:44px;margin-right:-12px;display:grid;place-items:center;cursor:pointer}.bn svg{width:16px;height:16px}
@@ -45,3 +45,4 @@ form{max-width:856px;margin:56px auto 0;text-align:left;background:rgba(255,255,
 
 @media print{.rv{display:none}}
 #about{scroll-margin-top:32px}
+.fl{display:grid;grid-auto-flow:column;grid-template-rows:repeat(3,auto);column-gap:40px}.fl a{color:var(--mist);text-decoration:none;min-height:32px}.fl a:hover{color:var(--aqua)}@media (max-width:767px){.fl{grid-template-rows:repeat(4,auto);column-gap:48px;justify-content:start}}
